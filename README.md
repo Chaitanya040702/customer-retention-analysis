@@ -6,6 +6,8 @@ An online gift shop has 13 months of order data. Which customers does it depend 
 
 > Practice project on a public dataset. Not client work.
 
+**Also in this repo:** [Sales file checker](other-projects/sales-file-checker) (Python) finds errors in a sales file before anyone reports on it. [Customer message sorter](other-projects/customer-message-sorter) (machine learning) sorts support messages and passes the unsure ones to a person.
+
 ## What the data says
 
 **1. A small group carries the shop.** The 332 customers with 11 or more orders are 8% of customers and half of net sales. About a third of customers (35%) ordered only once and bring in 6.5%.

@@ -1,0 +1,10 @@
+{
+  "train_messages": 9997,
+  "test_messages": 3080,
+  "topics": 77,
+  "accuracy_if_everything_automated": 0.9123,
+  "threshold": 0.495,
+  "share_handled_automatically": 0.8964,
+  "accuracy_on_automatic": 0.9536,
+  "accuracy_on_handed_over": 0.5549
+}
