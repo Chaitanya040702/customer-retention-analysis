@@ -1,0 +1,6 @@
+order_band,customers,customer_pct,sales_pct,avg_net_sales
+1 order,1505,34.7,6.5,356.0
+2 orders,831,19.2,6.5,650.0
+3-5 orders,1133,26.1,18.9,1376.0
+6-10 orders,533,12.3,17.6,2738.0
+11+ orders,332,7.7,50.5,12573.0

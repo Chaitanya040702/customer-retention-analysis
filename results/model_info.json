@@ -1,0 +1,14 @@
+{
+  "train_customers": 2798,
+  "train_bought_pct": 47.6,
+  "test_customers": 3360,
+  "test_bought_pct": 56.7,
+  "mean_predicted_pct": 48.8,
+  "coefficients": {
+    "recency_days": -0.176,
+    "orders": 0.858,
+    "net_sales": 0.252,
+    "tenure_days": -0.03,
+    "avg_order_value": 0.157
+  }
+}
