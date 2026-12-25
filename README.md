@@ -6,7 +6,7 @@ An online gift shop has 13 months of order data. Which customers does it depend 
 
 > Practice project on a public dataset. Not client work.
 
-**Also in this repo:** [Sales file checker](other-projects/sales-file-checker) (Python) finds errors in a sales file before anyone reports on it. [Customer message sorter](other-projects/customer-message-sorter) (machine learning) sorts support messages and passes the unsure ones to a person.
+**Related projects:** [Sales file checker](https://github.com/Chaitanya040702/sales-file-checker) finds errors in a sales file before anyone reports on it. [Customer message sorter](https://github.com/Chaitanya040702/customer-message-sorter) sorts support messages and passes the unsure ones to a person.
 
 ![Dashboard](images/dashboard.png)
 

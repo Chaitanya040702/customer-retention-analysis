@@ -1,5 +1,4 @@
 /data/
-other-projects/*/data/
 model.joblib
 __pycache__/
 .pytest_cache/
