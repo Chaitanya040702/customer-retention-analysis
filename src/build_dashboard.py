@@ -38,7 +38,7 @@ def main():
                    {"type": "bar", "dim": "Customer segment", "title": "Average order value by segment", "f": "money", "m": ["Order value", "Order"], "w": 3}],
         "findings": ["332 customers with 11 or more orders are 8% of customers and half of known-customer sales.",
                      "About a third of customers ordered only once. They bring in 6.5% of known-customer sales.",
-                     "595 repeat customers have lapsed. They had spent £609K in the period, so they are the first group to contact.",
+                     "595 repeat customers have lapsed. They had spent £572K in the period, so they are the first group to contact.",
                      "15% of net sales have no customer ID, so nobody can follow up on those orders."]}, ROOT / "dashboard.html")
 
 

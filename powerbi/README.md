@@ -25,6 +25,8 @@ DIVIDE ( - CALCULATE ( SUM ( fact_orders[amount] ), fact_orders[is_return] = 1 )
          CALCULATE ( SUM ( fact_orders[amount] ), fact_orders[is_return] = 0 ) )
 ```
 
-**Check:** with no filters, Net Sales should show **9,771,318** (£).
+**Check:** with no filters, Net Sales should show **9,696,590** (£).
+
+`is_return = 1` marks cancellations, discounts and manual corrections. They change net sales but don't count as orders.
 
 `customer_id = 0` means the order had no customer ID recorded.

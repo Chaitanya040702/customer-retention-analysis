@@ -31,10 +31,14 @@ def clean(df):
     df = keep(df, ~df.duplicated(), "Remove exact duplicate rows")
     # Real products start with 5 digits, or DCGS. The rest is postage, fees, bad debt, vouchers.
     is_product = df["stock_code"].str.match(r"^(\d{5}|DCGS)")
-    df = keep(df, is_product, "Remove non-product lines (postage, fees, adjustments, vouchers)")
+    # M (manual) and D (discount) lines correct the value of real orders. One of them cancels an order of
+    # 38,970, so dropping them would leave money in the totals that was never earned.
+    is_adjustment = df["stock_code"].str.upper().isin(["M", "D"])
+    df = keep(df, is_product | is_adjustment, "Remove non-product lines (postage, fees, bad debt, vouchers)")
     df = keep(df, df["unit_price"] > 0, "Remove zero-price lines (stock write-offs, samples)")
     df = df.copy()
-    df["is_return"] = df["invoice"].str.startswith("C").astype(int)
+    # 1 = cancellation or adjustment: it changes net sales but never counts as an order
+    df["is_return"] = (df["invoice"].str.startswith("C") | df["stock_code"].str.upper().isin(["M", "D"])).astype(int)
     df = keep(df, (df["quantity"] > 0) | (df["is_return"] == 1),
               "Remove negative quantities that are not cancellations")
     df = df.copy()

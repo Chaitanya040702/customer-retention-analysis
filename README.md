@@ -14,7 +14,7 @@ An online gift shop has 13 months of order data. Which customers does it depend 
 
 ## What the data says
 
-**1. A small group carries the shop.** The 332 customers with 11 or more orders are 8% of customers and half of net sales. About a third of customers (35%) ordered only once and bring in 6.5%.
+**1. A small group carries the shop.** The 332 customers with 11 or more orders are 8% of customers and half of the sales that can be linked to a customer (43% of all sales). About a third of customers (35%) ordered only once and bring in 6.5% of linked sales.
 
 ![Share of customers and sales by number of orders](images/customers_vs_sales.png)
 
@@ -22,9 +22,9 @@ An online gift shop has 13 months of order data. Which customers does it depend 
 
 ![Monthly retention by first-order month](images/cohort_retention.png)
 
-**3. There is a clear win-back list.** 595 repeat customers had placed no order in the last 90 days. They spent £609k in the period. The top 100 account for £310k of that, and they are listed in the Excel report.
+**3. There is a clear win-back list.** 595 repeat customers had placed no order in the last 90 days. They spent £572k in the period. The top 100 account for £273k of that, and they are listed in the Excel report.
 
-**4. A simple rule was as good as the model.** I tested whether machine learning could pick who would order in the next 90 days. Among each method's top 20% of customers, 89.7% of the model's picks ordered. Simply sorting by number of past orders got 89.6%. For this shop I would use the simple sort.
+**4. A simple rule was as good as the model.** I tested whether machine learning could pick who would order in the next 90 days. Among each method's top 20% of customers, 89.9% of the model's picks ordered. Simply sorting by number of past orders got 89.6%. For this shop I would use the simple sort.
 
 ![Model compared with two simple rules](images/model_vs_rules.png)
 
@@ -47,12 +47,14 @@ An online gift shop has 13 months of order data. Which customers does it depend 
 
 ## How the data was cleaned
 
-541,909 raw rows became 531,205. Every step is counted in [`results/cleaning_log.csv`](results/cleaning_log.csv).
+541,909 raw rows became 531,843. Every step is counted in [`results/cleaning_log.csv`](results/cleaning_log.csv).
 
 - 5,268 exact duplicate rows removed
-- 2,944 lines that aren't products removed: postage, Amazon fees, bad debt, vouchers
-- 2,492 zero-price lines removed
-- Cancellations kept and subtracted, so sales are net
+- 2,300 lines that aren't products removed: postage, Amazon fees, bad debt, vouchers
+- 2,498 zero-price lines removed
+- Cancellations, discounts and manual corrections kept, so sales are net. They never count as orders
+
+**Correction, December 2026:** an earlier version removed the manual corrections too. One of them cancelled a £38,970 order three minutes after it was placed, so that customer wrongly topped the win-back list. The list was worth £572k, not £609k.
 
 ## Limits
 

@@ -68,7 +68,7 @@ def main():
     for r in range(7, 12):
         for c, f in {2: "#,##0", 3: "0.0%", 4: "#,##0", 5: "0.0%", 6: "#,##0"}.items():
             ws.cell(r, c).number_format = f
-    ws["A13"], ws["A13"].font = "Net sales = sales minus cancellations, products only. Orders without a customer ID are not in this sheet.", NOTE
+    ws["A13"], ws["A13"].font = "Net sales = sales minus cancellations, discounts and manual corrections. Postage and fees are left out. Orders without a customer ID are not in this sheet.", NOTE
     widths(ws, [32, 13, 15, 15, 15, 17])
 
     header(wm, 1, ["Month", "Net sales (£)", "Orders", "Known customers", "Avg order (£)"])

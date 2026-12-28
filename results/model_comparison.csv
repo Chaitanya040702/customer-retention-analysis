@@ -1,4 +1,4 @@
 method,auc,pct_of_top_20pct_who_bought
-Logistic regression,0.741,89.7
+Logistic regression,0.741,89.9
 Rule: most recent first,0.685,76.5
 Rule: most orders first,0.723,89.6

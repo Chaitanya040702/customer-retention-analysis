@@ -1,6 +1,6 @@
 step,rows_left,rows_removed
 Raw rows,541909,0
 Remove exact duplicate rows,536641,5268
-"Remove non-product lines (postage, fees, adjustments, vouchers)",533697,2944
-"Remove zero-price lines (stock write-offs, samples)",531205,2492
-Remove negative quantities that are not cancellations,531205,0
+"Remove non-product lines (postage, fees, bad debt, vouchers)",534341,2300
+"Remove zero-price lines (stock write-offs, samples)",531843,2498
+Remove negative quantities that are not cancellations,531843,0

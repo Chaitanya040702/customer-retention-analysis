@@ -23,14 +23,14 @@ def order_bands():
     d = pd.read_csv(ROOT / "results/05_order_frequency.csv")
     fig, ax = plt.subplots(figsize=(8, 4))
     x, w = range(len(d)), 0.36
-    for off, col, colour, label in [(-0.19, "customer_pct", ORANGE, "% of customers"), (0.19, "sales_pct", BLUE, "% of net sales")]:
+    for off, col, colour, label in [(-0.19, "customer_pct", ORANGE, "% of customers"), (0.19, "sales_pct", BLUE, "% of known-customer sales")]:
         bars = ax.bar([i + off for i in x], d[col], w, color=colour, label=label)
         ax.bar_label(bars, fmt="%.0f%%", padding=2, color=INK, fontsize=9)
     ax.set_xticks(list(x), d["order_band"])
     ax.set_yticks([])
     ax.spines["left"].set_visible(False)
     ax.legend(frameon=False, loc="upper center")
-    ax.set_title("8% of customers bring in half of sales", loc="left", fontweight="bold", pad=12)
+    ax.set_title("8% of customers bring in half of known-customer sales", loc="left", fontweight="bold", pad=12)
     save(fig, "customers_vs_sales.png")
 
 

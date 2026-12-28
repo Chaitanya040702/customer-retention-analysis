@@ -8,17 +8,16 @@ customer_id,country,segment,orders,last_order
 17511,United Kingdom,Active repeat,31.0,2011-12-07
 16684,United Kingdom,Active repeat,28.0,2011-12-05
 13694,United Kingdom,Active repeat,50.0,2011-12-06
-16029,United Kingdom,Active repeat,62.0,2011-11-01
 15311,United Kingdom,Active repeat,91.0,2011-12-09
 13089,United Kingdom,Active repeat,97.0,2011-12-07
 15061,United Kingdom,Active repeat,48.0,2011-12-06
+16029,United Kingdom,Active repeat,62.0,2011-11-01
 14096,United Kingdom,Active repeat,17.0,2011-12-05
 17949,United Kingdom,Active repeat,44.0,2011-12-08
 15769,United Kingdom,Active repeat,26.0,2011-12-02
 14298,United Kingdom,Active repeat,44.0,2011-12-01
 14088,United Kingdom,Active repeat,13.0,2011-11-29
 17841,United Kingdom,Active repeat,124.0,2011-12-08
-15098,United Kingdom,Lapsed repeat,3.0,2011-06-10
 13798,United Kingdom,Active repeat,57.0,2011-12-08
 16422,United Kingdom,Active repeat,51.0,2011-11-22
 12931,United Kingdom,Active repeat,15.0,2011-11-18
@@ -26,14 +25,14 @@ customer_id,country,segment,orders,last_order
 15838,United Kingdom,Active repeat,19.0,2011-11-28
 17389,United Kingdom,Active repeat,34.0,2011-12-09
 17404,Sweden,Active repeat,13.0,2011-12-05
-12748,United Kingdom,Active repeat,206.0,2011-12-09
 13098,United Kingdom,Active repeat,28.0,2011-12-08
+12748,United Kingdom,Active repeat,206.0,2011-12-09
 13081,United Kingdom,Active repeat,11.0,2011-11-28
 13408,United Kingdom,Active repeat,62.0,2011-12-08
 14680,United Kingdom,Active repeat,16.0,2011-11-14
+17857,United Kingdom,Active repeat,22.0,2011-12-05
 16333,United Kingdom,Active repeat,22.0,2011-12-02
 13777,United Kingdom,Active repeat,33.0,2011-12-09
-17857,United Kingdom,Active repeat,22.0,2011-12-05
 15749,United Kingdom,Lapsed repeat,3.0,2011-04-18
 16210,United Kingdom,Active repeat,17.0,2011-12-08
 12753,Japan,Active repeat,6.0,2011-11-17
@@ -60,26 +59,27 @@ customer_id,country,segment,orders,last_order
 14866,United Kingdom,Active repeat,11.0,2011-11-29
 16705,United Kingdom,Active repeat,20.0,2011-12-09
 12433,Norway,Active repeat,7.0,2011-12-09
-15498,United Kingdom,Active repeat,27.0,2011-12-07
 12477,Germany,Active repeat,6.0,2011-11-17
 17735,United Kingdom,Active repeat,19.0,2011-12-07
 14258,United Kingdom,Active repeat,9.0,2011-11-30
 13078,United Kingdom,Active repeat,26.0,2011-12-06
+15498,United Kingdom,Active repeat,27.0,2011-12-07
 16000,United Kingdom,Active repeat,3.0,2011-12-07
 15640,United Kingdom,Active repeat,15.0,2011-12-05
 12621,Germany,Active repeat,20.0,2011-12-08
 12681,France,Active repeat,22.0,2011-11-25
-17340,United Kingdom,Active repeat,11.0,2011-11-10
 12557,Spain,Active repeat,5.0,2011-11-23
 16525,United Kingdom,Active repeat,26.0,2011-12-07
+17340,United Kingdom,Active repeat,11.0,2011-11-10
 12939,United Kingdom,Active repeat,8.0,2011-10-06
-12540,Spain,Active repeat,17.0,2011-11-20
 14606,United Kingdom,Active repeat,90.0,2011-12-08
+12540,Spain,Active repeat,17.0,2011-11-20
 14194,United Kingdom,Active repeat,21.0,2011-12-05
 15125,United Kingdom,Active repeat,15.0,2011-11-14
 12409,Switzerland,Active repeat,3.0,2011-09-22
 14895,United Kingdom,Active repeat,20.0,2011-12-02
 12682,France,Active repeat,31.0,2011-12-06
+14607,United Kingdom,Active repeat,12.0,2011-11-24
 12971,United Kingdom,Active repeat,86.0,2011-12-06
 13340,United Kingdom,Active repeat,7.0,2011-10-25
 17581,United Kingdom,Active repeat,25.0,2011-12-09
@@ -96,7 +96,6 @@ customer_id,country,segment,orders,last_order
 16843,United Kingdom,Active repeat,16.0,2011-10-28
 17865,United Kingdom,Active repeat,20.0,2011-11-09
 17706,United Kingdom,Active repeat,17.0,2011-12-05
-14607,United Kingdom,Active repeat,12.0,2011-11-24
 13199,United Kingdom,Active repeat,37.0,2011-12-06
 13001,United Kingdom,Active repeat,13.0,2011-12-05
 15078,United Kingdom,Active repeat,32.0,2011-12-02
@@ -118,13 +117,12 @@ customer_id,country,segment,orders,last_order
 17017,United Kingdom,Active repeat,20.0,2011-12-07
 16656,United Kingdom,Active repeat,15.0,2011-11-17
 17243,United Kingdom,Active repeat,26.0,2011-12-08
-14527,United Kingdom,Active repeat,55.0,2011-12-07
 18139,United Kingdom,Active repeat,6.0,2011-11-22
 12567,France,Active repeat,10.0,2011-11-17
 16558,United Kingdom,Active repeat,20.0,2011-12-09
 15358,United Kingdom,Active repeat,22.0,2011-12-05
-16672,United Kingdom,Active repeat,20.0,2011-12-07
 14936,Channel Islands,Active repeat,8.0,2011-11-06
+16672,United Kingdom,Active repeat,20.0,2011-12-07
 14056,United Kingdom,Active repeat,23.0,2011-12-08
 13854,United Kingdom,Active repeat,25.0,2011-12-01
 14952,United Kingdom,Active repeat,11.0,2011-10-11
@@ -132,9 +130,10 @@ customer_id,country,segment,orders,last_order
 18109,United Kingdom,Active repeat,26.0,2011-12-08
 12435,Denmark,Active repeat,2.0,2011-09-21
 15290,United Kingdom,Active repeat,18.0,2011-12-05
-13629,United Kingdom,Active repeat,11.0,2011-11-16
 14796,United Kingdom,Active repeat,17.0,2011-12-08
+13629,United Kingdom,Active repeat,11.0,2011-11-16
 13093,United Kingdom,Lapsed repeat,8.0,2011-03-09
+14527,United Kingdom,Active repeat,55.0,2011-12-07
 17811,United Kingdom,Active repeat,39.0,2011-12-05
 15044,United Kingdom,Active repeat,17.0,2011-11-20
 15194,United Kingdom,Active repeat,15.0,2011-12-06
@@ -153,33 +152,33 @@ customer_id,country,segment,orders,last_order
 14961,United Kingdom,Active repeat,9.0,2011-11-29
 12798,Japan,Active repeat,3.0,2011-11-29
 15465,United Kingdom,Active repeat,18.0,2011-11-20
+12428,Finland,Active repeat,8.0,2011-11-14
 13027,United Kingdom,Lapsed repeat,6.0,2011-08-18
 12989,United Kingdom,Active repeat,15.0,2011-12-06
 16187,United Kingdom,Active repeat,15.0,2011-11-08
 17416,United Kingdom,Active repeat,7.0,2011-11-10
 16713,United Kingdom,Active repeat,15.0,2011-11-21
-12830,United Kingdom,Active repeat,6.0,2011-11-02
 16532,United Kingdom,Active repeat,3.0,2011-11-22
+12830,United Kingdom,Active repeat,6.0,2011-11-02
 15601,United Kingdom,Active repeat,14.0,2011-11-28
 18055,United Kingdom,Active repeat,10.0,2011-12-02
 13576,United Kingdom,Active repeat,18.0,2011-11-29
+15023,United Kingdom,Active repeat,11.0,2011-12-06
 16746,United Kingdom,Active repeat,18.0,2011-12-05
 16353,United Kingdom,Active repeat,23.0,2011-12-06
-15023,United Kingdom,Active repeat,11.0,2011-12-06
 15249,United Kingdom,Active repeat,13.0,2011-11-08
 16652,United Kingdom,Active repeat,7.0,2011-10-12
 12583,France,Active repeat,15.0,2011-12-07
 16182,United Kingdom,Active repeat,4.0,2011-09-28
 15144,United Kingdom,Active repeat,17.0,2011-12-01
 16923,United Kingdom,Active repeat,19.0,2011-11-27
-12766,Portugal,Active repeat,7.0,2011-12-06
 17338,United Kingdom,Active repeat,8.0,2011-11-22
+12766,Portugal,Active repeat,7.0,2011-12-06
 12474,Germany,Active repeat,18.0,2011-11-22
 15694,United Kingdom,Active repeat,13.0,2011-12-09
 16814,United Kingdom,Active repeat,21.0,2011-11-25
-13871,United Kingdom,Active repeat,13.0,2011-11-17
-12428,Finland,Active repeat,8.0,2011-11-14
 15482,United Kingdom,Active repeat,11.0,2011-11-24
+13871,United Kingdom,Active repeat,13.0,2011-11-17
 13102,United Kingdom,Active repeat,24.0,2011-12-08
 12705,Germany,Active repeat,8.0,2011-11-24
 18223,United Kingdom,Active repeat,14.0,2011-12-05
@@ -188,9 +187,9 @@ customer_id,country,segment,orders,last_order
 13709,United Kingdom,Active repeat,13.0,2011-12-06
 12357,Switzerland,Recent one-time,1.0,2011-11-06
 12359,Cyprus,Active repeat,4.0,2011-10-13
+17315,United Kingdom,Active repeat,36.0,2011-12-08
 13668,United Kingdom,Active repeat,21.0,2011-12-07
 15005,United Kingdom,Active repeat,28.0,2011-11-24
-17315,United Kingdom,Active repeat,36.0,2011-12-08
 14057,United Kingdom,Active repeat,17.0,2011-11-16
 14060,United Kingdom,Active repeat,19.0,2011-12-05
 15939,United Kingdom,Active repeat,14.0,2011-09-11
@@ -208,7 +207,6 @@ customer_id,country,segment,orders,last_order
 14415,United Kingdom,Active repeat,13.0,2011-12-08
 15218,United Kingdom,Active repeat,11.0,2011-11-29
 17686,United Kingdom,Active repeat,7.0,2011-12-02
-13316,United Kingdom,Active repeat,4.0,2011-11-02
 12472,Germany,Active repeat,7.0,2011-11-07
 13178,United Kingdom,Active repeat,11.0,2011-11-13
 12626,Germany,Active repeat,9.0,2011-11-16
@@ -223,7 +221,7 @@ customer_id,country,segment,orders,last_order
 12839,United Kingdom,Active repeat,14.0,2011-12-07
 16767,United Kingdom,Active repeat,11.0,2011-11-09
 17757,United Kingdom,Active repeat,30.0,2011-12-08
-12539,Spain,Active repeat,4.0,2011-11-17
+13316,United Kingdom,Active repeat,4.0,2011-11-02
 18118,United Kingdom,Active repeat,26.0,2011-11-29
 15502,United Kingdom,Active repeat,10.0,2011-11-24
 14049,United Kingdom,Active repeat,4.0,2011-11-23
@@ -233,10 +231,9 @@ customer_id,country,segment,orders,last_order
 15805,United Kingdom,Active repeat,17.0,2011-11-16
 17719,United Kingdom,Active repeat,15.0,2011-11-02
 18225,United Kingdom,Active repeat,12.0,2011-12-06
-16161,United Kingdom,Active repeat,19.0,2011-12-08
-17809,United Kingdom,Active repeat,12.0,2011-11-23
 16265,United Kingdom,Active repeat,9.0,2011-11-30
 13269,United Kingdom,Active repeat,15.0,2011-12-08
+16161,United Kingdom,Active repeat,19.0,2011-12-08
 16303,United Kingdom,Active repeat,3.0,2011-11-14
 17850,United Kingdom,Lapsed repeat,34.0,2010-12-02
 17730,United Kingdom,Active repeat,13.0,2011-12-06
@@ -287,15 +284,16 @@ customer_id,country,segment,orders,last_order
 14191,United Kingdom,Active repeat,13.0,2011-12-08
 15187,United Kingdom,Active repeat,15.0,2011-12-08
 14180,United Kingdom,Active repeat,25.0,2011-11-29
+17809,United Kingdom,Active repeat,12.0,2011-11-23
 14159,United Kingdom,Active repeat,11.0,2011-11-20
 14189,United Kingdom,Active repeat,15.0,2011-12-07
+15291,United Kingdom,Active repeat,14.0,2011-11-14
 14286,United Kingdom,Active repeat,3.0,2011-11-16
 14004,United Kingdom,Active repeat,7.0,2011-10-27
 14390,United Kingdom,Active repeat,9.0,2011-11-29
 16931,United Kingdom,Active repeat,21.0,2011-12-04
-15291,United Kingdom,Active repeat,14.0,2011-11-14
-12700,France,Active repeat,4.0,2011-12-02
 17068,United Kingdom,Active repeat,21.0,2011-11-27
+12700,France,Active repeat,4.0,2011-12-02
 17613,United Kingdom,Active repeat,14.0,2011-11-17
 15032,United Kingdom,Lapsed repeat,3.0,2011-03-28
 17364,United Kingdom,Active repeat,11.0,2011-12-09
@@ -324,11 +322,11 @@ customer_id,country,segment,orders,last_order
 12747,United Kingdom,Active repeat,11.0,2011-12-07
 15971,United Kingdom,Active repeat,12.0,2011-11-22
 12757,Portugal,Active repeat,9.0,2011-11-24
-12536,France,Recent one-time,1.0,2011-10-11
-14525,United Kingdom,Active repeat,9.0,2011-11-20
 12949,United Kingdom,Active repeat,8.0,2011-11-09
 13384,United Kingdom,Active repeat,7.0,2011-11-09
 17920,United Kingdom,Active repeat,17.0,2011-12-05
+12536,France,Recent one-time,1.0,2011-10-11
+14525,United Kingdom,Active repeat,9.0,2011-11-20
 13555,United Kingdom,Active repeat,4.0,2011-09-27
 13988,United Kingdom,Active repeat,6.0,2011-11-20
 15570,United Kingdom,Active repeat,12.0,2011-12-02
@@ -336,8 +334,8 @@ customer_id,country,segment,orders,last_order
 12627,Germany,Active repeat,6.0,2011-11-29
 18041,United Kingdom,Active repeat,21.0,2011-11-28
 16592,United Kingdom,Active repeat,16.0,2011-12-05
-16401,United Kingdom,Active repeat,12.0,2011-12-08
 14092,United Kingdom,Active repeat,14.0,2011-12-02
+16401,United Kingdom,Active repeat,12.0,2011-12-08
 14401,United Kingdom,Active repeat,13.0,2011-12-05
 16549,United Kingdom,Active repeat,10.0,2011-11-29
 12500,Germany,Active repeat,11.0,2011-11-16
@@ -359,7 +357,6 @@ customer_id,country,segment,orders,last_order
 14426,United Kingdom,Active repeat,10.0,2011-11-16
 17593,United Kingdom,Active repeat,5.0,2011-12-06
 13802,United Kingdom,Lapsed repeat,3.0,2011-07-24
-15299,United Kingdom,Active repeat,6.0,2011-10-03
 14739,United Kingdom,Active repeat,7.0,2011-12-05
 12484,Spain,Active repeat,4.0,2011-11-04
 14277,France,Active repeat,3.0,2011-11-24
@@ -369,18 +366,21 @@ customer_id,country,segment,orders,last_order
 12779,Poland,Active repeat,8.0,2011-11-02
 13999,United Kingdom,Active repeat,12.0,2011-11-29
 15195,United Kingdom,Recent one-time,1.0,2011-12-07
+12539,Spain,Active repeat,4.0,2011-11-17
 15804,United Kingdom,Active repeat,13.0,2011-12-09
 18073,United Kingdom,Lapsed repeat,12.0,2011-08-17
 12841,United Kingdom,Active repeat,25.0,2011-12-05
+16327,United Kingdom,Active repeat,6.0,2011-11-25
 12749,United Kingdom,Active repeat,5.0,2011-12-06
 17091,United Kingdom,Active repeat,9.0,2011-12-07
+15867,United Kingdom,Active repeat,15.0,2011-12-04
 13435,United Kingdom,Active repeat,7.0,2011-12-04
 12712,Germany,Active repeat,13.0,2011-11-11
-16327,United Kingdom,Active repeat,6.0,2011-11-25
 16655,United Kingdom,Active repeat,6.0,2011-11-22
-15867,United Kingdom,Active repeat,15.0,2011-12-04
+15299,United Kingdom,Active repeat,6.0,2011-10-03
 15298,United Kingdom,Active repeat,12.0,2011-12-07
 16168,United Kingdom,Active repeat,27.0,2011-11-29
+18087,United Kingdom,Lapsed one-time,1.0,2011-02-22
 13124,United Kingdom,Active repeat,3.0,2011-09-11
 17173,United Kingdom,Active repeat,8.0,2011-12-04
 13523,United Kingdom,Active repeat,5.0,2011-11-06
@@ -403,9 +403,8 @@ customer_id,country,segment,orders,last_order
 16570,United Kingdom,Active repeat,10.0,2011-11-24
 13327,United Kingdom,Active repeat,8.0,2011-11-01
 18079,United Kingdom,Active repeat,4.0,2011-10-25
-15296,United Kingdom,Active repeat,6.0,2011-10-20
 16712,United Kingdom,Active repeat,11.0,2011-11-30
-13137,United Kingdom,Active repeat,8.0,2011-11-29
+15296,United Kingdom,Active repeat,6.0,2011-10-20
 12449,Belgium,Active repeat,4.0,2011-11-17
 13082,United Kingdom,Lapsed repeat,9.0,2011-08-05
 14132,United Kingdom,Active repeat,11.0,2011-12-07
@@ -413,6 +412,7 @@ customer_id,country,segment,orders,last_order
 17203,United Kingdom,Active repeat,6.0,2011-11-04
 15484,United Kingdom,Active repeat,4.0,2011-12-08
 13426,United Kingdom,Active repeat,10.0,2011-12-09
+13137,United Kingdom,Active repeat,8.0,2011-11-29
 12656,France,Active repeat,5.0,2011-11-22
 14503,United Kingdom,Active repeat,6.0,2011-12-06
 15544,United Kingdom,Active repeat,9.0,2011-11-30
@@ -438,6 +438,7 @@ customer_id,country,segment,orders,last_order
 14395,United Kingdom,Active repeat,9.0,2011-12-07
 15974,United Kingdom,Active repeat,7.0,2011-10-31
 14221,United Kingdom,Active repeat,9.0,2011-10-28
+15581,United Kingdom,Lapsed repeat,10.0,2011-07-06
 12727,France,Active repeat,7.0,2011-11-29
 12370,Cyprus,Active repeat,4.0,2011-10-19
 13993,United Kingdom,Active repeat,9.0,2011-10-28
@@ -493,22 +494,22 @@ customer_id,country,segment,orders,last_order
 15632,United Kingdom,Active repeat,8.0,2011-11-24
 15065,United Kingdom,Active repeat,4.0,2011-11-02
 12569,Germany,Active repeat,32.0,2011-12-07
+13268,United Kingdom,Active repeat,10.0,2011-11-22
 13685,United Kingdom,Active repeat,7.0,2011-12-07
 12668,Germany,Active repeat,4.0,2011-11-28
 14175,United Kingdom,Active repeat,3.0,2011-10-11
 17672,United Kingdom,Active repeat,2.0,2011-10-20
-13268,United Kingdom,Active repeat,10.0,2011-11-22
 13135,United Kingdom,Lapsed one-time,1.0,2011-05-27
 12647,Germany,Active repeat,12.0,2011-11-17
 14235,United Kingdom,Active repeat,5.0,2011-09-25
 14099,United Kingdom,Active repeat,11.0,2011-11-23
 15491,United Kingdom,Lapsed repeat,6.0,2011-09-05
-13047,United Kingdom,Active repeat,9.0,2011-10-14
 14257,United Kingdom,Active repeat,5.0,2011-10-06
 13362,United Kingdom,Active repeat,4.0,2011-11-30
 13869,United Kingdom,Lapsed repeat,4.0,2011-08-08
 17059,United Kingdom,Active repeat,5.0,2011-11-10
 13742,United Kingdom,Active repeat,12.0,2011-11-23
+13047,United Kingdom,Active repeat,9.0,2011-10-14
 17231,United Kingdom,Active repeat,10.0,2011-11-27
 12910,United Kingdom,Active repeat,8.0,2011-11-16
 15998,United Kingdom,Active repeat,5.0,2011-11-03
@@ -524,10 +525,9 @@ customer_id,country,segment,orders,last_order
 16905,United Kingdom,Active repeat,7.0,2011-12-04
 18094,United Kingdom,Active repeat,7.0,2011-09-19
 16326,United Kingdom,Active repeat,14.0,2011-12-04
-12754,Japan,Lapsed repeat,3.0,2011-04-18
 17799,United Kingdom,Active repeat,10.0,2011-11-17
-16156,United Kingdom,Active repeat,9.0,2011-12-01
 14456,United Kingdom,Active repeat,9.0,2011-12-04
+16156,United Kingdom,Active repeat,9.0,2011-12-01
 12502,Spain,Lapsed repeat,5.0,2011-09-05
 14307,United Kingdom,Active repeat,6.0,2011-09-12
 15861,United Kingdom,Active repeat,8.0,2011-11-27
@@ -539,7 +539,7 @@ customer_id,country,segment,orders,last_order
 17659,United Kingdom,Active repeat,12.0,2011-11-22
 14639,United Kingdom,Active repeat,6.0,2011-10-18
 14146,United Kingdom,Active repeat,5.0,2011-12-01
-14543,United Kingdom,Active repeat,16.0,2011-11-11
+12754,Japan,Lapsed repeat,3.0,2011-04-18
 16686,United Kingdom,Active repeat,7.0,2011-10-23
 14868,United Kingdom,Active repeat,8.0,2011-12-06
 16393,United Kingdom,Active repeat,13.0,2011-12-07
@@ -548,7 +548,7 @@ customer_id,country,segment,orders,last_order
 12916,United Kingdom,Lapsed repeat,4.0,2011-07-24
 17512,United Kingdom,Active repeat,10.0,2011-11-11
 12906,United Kingdom,Active repeat,5.0,2011-11-28
-18087,United Kingdom,Lapsed one-time,1.0,2011-02-22
+14543,United Kingdom,Active repeat,16.0,2011-11-11
 12619,Germany,Active repeat,8.0,2011-11-23
 15514,United Kingdom,Active repeat,11.0,2011-11-27
 17924,United Kingdom,Active repeat,7.0,2011-11-28
@@ -561,7 +561,6 @@ customer_id,country,segment,orders,last_order
 15628,United Kingdom,Active repeat,9.0,2011-12-05
 14530,United Kingdom,Active repeat,6.0,2011-11-14
 18145,United Kingdom,Active repeat,4.0,2011-11-27
-17728,United Kingdom,Active repeat,3.0,2011-12-06
 14299,United Kingdom,Active repeat,9.0,2011-12-01
 13451,United Kingdom,Active repeat,5.0,2011-11-13
 14852,United Kingdom,Active repeat,6.0,2011-10-12
@@ -585,17 +584,17 @@ customer_id,country,segment,orders,last_order
 16316,United Kingdom,Active repeat,8.0,2011-10-06
 13870,United Kingdom,Active repeat,8.0,2011-12-07
 16764,United Kingdom,Active repeat,13.0,2011-12-06
+16928,United Kingdom,Active repeat,17.0,2011-09-20
 17084,United Kingdom,Active repeat,2.0,2011-11-04
 17504,United Kingdom,Lapsed repeat,9.0,2011-05-17
-17213,United Kingdom,Active repeat,7.0,2011-10-30
-16928,United Kingdom,Active repeat,17.0,2011-09-20
-14121,United Kingdom,Active repeat,4.0,2011-12-06
 13174,United Kingdom,Active repeat,3.0,2011-11-23
+17213,United Kingdom,Active repeat,7.0,2011-10-30
+14121,United Kingdom,Active repeat,4.0,2011-12-06
+15993,United Kingdom,Active repeat,7.0,2011-12-01
 16003,United Kingdom,Active repeat,5.0,2011-11-10
 12670,France,Active repeat,5.0,2011-11-29
 14854,United Kingdom,Active repeat,7.0,2011-09-22
 14903,United Kingdom,Active repeat,5.0,2011-11-18
-15993,United Kingdom,Active repeat,7.0,2011-12-01
 15673,United Kingdom,Active repeat,4.0,2011-09-12
 14125,United Kingdom,Active repeat,3.0,2011-11-29
 15356,United Kingdom,Active repeat,10.0,2011-11-08
@@ -604,12 +603,11 @@ customer_id,country,segment,orders,last_order
 13230,United Kingdom,Active repeat,14.0,2011-12-05
 13285,United Kingdom,Active repeat,4.0,2011-11-16
 13654,United Kingdom,Active repeat,6.0,2011-10-27
-15796,United Kingdom,Active repeat,8.0,2011-12-08
 13971,United Kingdom,Active repeat,8.0,2011-11-21
-15521,United Kingdom,Active repeat,8.0,2011-10-30
 14107,United Kingdom,Active repeat,7.0,2011-10-19
 17386,United Kingdom,Active repeat,6.0,2011-12-02
 14732,United Kingdom,Active repeat,8.0,2011-12-01
+15796,United Kingdom,Active repeat,8.0,2011-12-08
 15321,United Kingdom,Active repeat,3.0,2011-09-30
 12395,Belgium,Active repeat,12.0,2011-11-20
 14439,Greece,Lapsed one-time,1.0,2011-01-24
@@ -638,11 +636,13 @@ customer_id,country,segment,orders,last_order
 13804,United Kingdom,Active repeat,7.0,2011-11-09
 13895,United Kingdom,Active repeat,4.0,2011-11-11
 12408,Belgium,Active repeat,5.0,2011-11-07
+12473,Germany,Active repeat,3.0,2011-10-17
 18077,United Kingdom,Active repeat,11.0,2011-12-01
 13021,United Kingdom,Active repeat,9.0,2011-12-05
 13911,United Kingdom,Active repeat,9.0,2011-10-13
 18260,United Kingdom,Lapsed repeat,6.0,2011-06-20
 12685,France,Active repeat,6.0,2011-11-11
+15521,United Kingdom,Active repeat,8.0,2011-10-30
 17655,United Kingdom,Active repeat,7.0,2011-11-29
 15485,United Kingdom,Active repeat,3.0,2011-11-09
 16308,United Kingdom,Active repeat,4.0,2011-11-02
@@ -650,24 +650,24 @@ customer_id,country,segment,orders,last_order
 14397,United Kingdom,Active repeat,19.0,2011-12-07
 12456,Switzerland,Active repeat,3.0,2011-10-26
 13136,United Kingdom,Active repeat,5.0,2011-10-14
-12473,Germany,Active repeat,3.0,2011-10-17
 14676,United Kingdom,Active repeat,6.0,2011-11-08
 13883,United Kingdom,Active repeat,5.0,2011-11-29
+15033,United Kingdom,Active repeat,10.0,2011-12-05
 14334,United Kingdom,Active repeat,8.0,2011-11-23
 18075,United Kingdom,Active repeat,10.0,2011-11-16
-15033,United Kingdom,Active repeat,10.0,2011-12-05
 14243,United Kingdom,Active repeat,10.0,2011-12-01
 15572,United Kingdom,Active repeat,7.0,2011-12-05
 17317,United Kingdom,Active repeat,3.0,2011-10-24
 16912,United Kingdom,Active repeat,11.0,2011-11-11
 15245,United Kingdom,Lapsed repeat,3.0,2011-07-28
+17728,United Kingdom,Active repeat,3.0,2011-12-06
 17314,United Kingdom,Active repeat,8.0,2011-11-15
 13344,United Kingdom,Active repeat,3.0,2011-10-03
 17700,United Kingdom,Active repeat,4.0,2011-11-23
 18245,United Kingdom,Active repeat,7.0,2011-12-02
 13695,United Kingdom,Active repeat,15.0,2011-11-08
-13471,United Kingdom,Active repeat,4.0,2011-12-08
 17449,United Kingdom,Active repeat,7.0,2011-12-07
+13471,United Kingdom,Active repeat,4.0,2011-12-08
 16477,United Kingdom,Active repeat,7.0,2011-10-07
 12356,Portugal,Active repeat,3.0,2011-11-17
 12913,United Kingdom,Active repeat,5.0,2011-12-05
@@ -696,7 +696,6 @@ customer_id,country,segment,orders,last_order
 13658,United Kingdom,Active repeat,5.0,2011-11-30
 15089,United Kingdom,Active repeat,6.0,2011-11-29
 16143,United Kingdom,Active repeat,6.0,2011-12-06
-15527,United Kingdom,Active repeat,8.0,2011-11-21
 12726,France,Active repeat,7.0,2011-11-11
 17589,United Kingdom,Active repeat,4.0,2011-10-10
 15980,United Kingdom,Active repeat,3.0,2011-09-12
@@ -706,9 +705,9 @@ customer_id,country,segment,orders,last_order
 17722,United Kingdom,Lapsed repeat,4.0,2011-09-04
 18065,United Kingdom,Active repeat,14.0,2011-12-04
 13722,United Kingdom,Lapsed repeat,3.0,2011-07-31
+17530,United Kingdom,Active repeat,10.0,2011-12-08
 14930,Channel Islands,Lapsed repeat,3.0,2011-08-23
 14493,United Kingdom,Active repeat,5.0,2011-12-02
-17530,United Kingdom,Active repeat,10.0,2011-12-08
 12625,Germany,Lapsed repeat,2.0,2011-05-12
 12578,Italy,Active repeat,2.0,2011-11-18
 15370,United Kingdom,Active repeat,7.0,2011-10-30
@@ -717,18 +716,18 @@ customer_id,country,segment,orders,last_order
 17634,United Kingdom,Active repeat,9.0,2011-11-03
 14440,United Kingdom,Active repeat,5.0,2011-12-01
 15140,United Kingdom,Active repeat,7.0,2011-10-18
+15527,United Kingdom,Active repeat,8.0,2011-11-21
 12708,Germany,Active repeat,10.0,2011-11-10
 12455,Cyprus,Active repeat,5.0,2011-09-27
 18259,United Kingdom,Active repeat,3.0,2011-11-15
 17434,United Kingdom,Active repeat,7.0,2011-12-07
 14239,United Kingdom,Active repeat,11.0,2011-10-27
-17744,United Kingdom,Active repeat,6.0,2011-12-06
 14309,United Kingdom,Active repeat,9.0,2011-12-01
 15755,United Kingdom,Active repeat,6.0,2011-11-29
 13394,United Kingdom,Active repeat,8.0,2011-12-08
 12600,Germany,Active repeat,10.0,2011-11-11
-14290,United Kingdom,Active repeat,5.0,2011-11-28
 14502,United Kingdom,Active repeat,11.0,2011-11-20
+14290,United Kingdom,Active repeat,5.0,2011-11-28
 15288,United Kingdom,Active repeat,5.0,2011-10-27
 15785,United Kingdom,Active repeat,5.0,2011-11-07
 12360,Austria,Active repeat,3.0,2011-10-18
@@ -739,9 +738,9 @@ customer_id,country,segment,orders,last_order
 13704,United Kingdom,Active repeat,9.0,2011-12-04
 12520,Germany,Active repeat,5.0,2011-09-21
 15704,United Kingdom,Lapsed repeat,4.0,2011-07-22
+17744,United Kingdom,Active repeat,6.0,2011-12-06
 17313,United Kingdom,Recent one-time,1.0,2011-11-08
 14554,United Kingdom,Active repeat,4.0,2011-11-29
-14808,United Kingdom,Active repeat,8.0,2011-10-31
 17954,United Kingdom,Active repeat,12.0,2011-12-04
 17188,United Kingdom,Active repeat,7.0,2011-11-28
 13994,United Kingdom,Active repeat,6.0,2011-12-06
@@ -754,14 +753,13 @@ customer_id,country,segment,orders,last_order
 13700,United Kingdom,Active repeat,10.0,2011-11-13
 14432,United Kingdom,Active repeat,6.0,2011-11-30
 15235,United Kingdom,Lapsed repeat,12.0,2011-05-06
+16771,United Kingdom,Active repeat,5.0,2011-11-06
 15281,United Kingdom,Active repeat,9.0,2011-10-12
 16293,United Kingdom,Active repeat,10.0,2011-11-18
 18242,United Kingdom,Active repeat,4.0,2011-09-28
-16771,United Kingdom,Active repeat,5.0,2011-11-06
 16782,United Kingdom,Active repeat,13.0,2011-11-29
 15665,United Kingdom,Lapsed repeat,2.0,2011-06-24
 14825,United Kingdom,Active repeat,12.0,2011-12-06
-12755,Japan,Lapsed repeat,2.0,2011-03-04
 13527,United Kingdom,Active repeat,7.0,2011-11-06
 16735,United Kingdom,Active repeat,5.0,2011-09-22
 12397,Belgium,Active repeat,2.0,2011-11-04
@@ -769,7 +767,9 @@ customer_id,country,segment,orders,last_order
 17442,United Kingdom,Active repeat,6.0,2011-11-03
 12653,Israel,Lapsed repeat,2.0,2011-07-14
 14211,United Kingdom,Active repeat,9.0,2011-10-17
+15797,United Kingdom,Lapsed repeat,3.0,2011-08-18
 13115,United Kingdom,Active repeat,4.0,2011-11-28
+12755,Japan,Lapsed repeat,2.0,2011-03-04
 17696,United Kingdom,Active repeat,8.0,2011-11-01
 15123,United Kingdom,Active repeat,2.0,2011-12-02
 13680,United Kingdom,Active repeat,4.0,2011-12-08
@@ -777,7 +777,6 @@ customer_id,country,segment,orders,last_order
 14776,United Kingdom,Active repeat,11.0,2011-10-19
 14700,United Kingdom,Active repeat,3.0,2011-11-07
 17591,United Kingdom,Active repeat,7.0,2011-09-27
-15797,United Kingdom,Lapsed repeat,3.0,2011-08-18
 13365,United Kingdom,Active repeat,2.0,2011-11-06
 13862,United Kingdom,Active repeat,8.0,2011-11-21
 15179,United Kingdom,Active repeat,5.0,2011-11-21
@@ -792,10 +791,10 @@ customer_id,country,segment,orders,last_order
 16456,United Kingdom,Lapsed repeat,5.0,2011-09-01
 12935,United Kingdom,Active repeat,7.0,2011-12-07
 12856,United Kingdom,Active repeat,6.0,2011-12-02
-17940,United Kingdom,Active repeat,9.0,2011-10-21
+14808,United Kingdom,Active repeat,8.0,2011-10-31
 14341,United Kingdom,Active repeat,8.0,2011-10-25
-16966,United Kingdom,Active repeat,7.0,2011-12-01
 13224,United Kingdom,Active repeat,2.0,2011-10-10
+16966,United Kingdom,Active repeat,7.0,2011-12-01
 17272,United Kingdom,Active repeat,4.0,2011-10-28
 16057,United Kingdom,Active repeat,7.0,2011-11-23
 13317,United Kingdom,Active repeat,6.0,2011-10-04
@@ -809,6 +808,7 @@ customer_id,country,segment,orders,last_order
 14691,United Kingdom,Active repeat,5.0,2011-11-09
 13517,United Kingdom,Active repeat,3.0,2011-10-11
 18173,United Kingdom,Active repeat,4.0,2011-09-14
+12684,France,Active repeat,6.0,2011-12-02
 14461,United Kingdom,Lapsed repeat,3.0,2011-07-14
 15058,United Kingdom,Active repeat,11.0,2011-11-14
 13755,United Kingdom,Active repeat,9.0,2011-12-06
@@ -829,7 +829,6 @@ customer_id,country,segment,orders,last_order
 16407,United Kingdom,Active repeat,10.0,2011-11-27
 14515,United Kingdom,Active repeat,6.0,2011-11-22
 15834,United Kingdom,Active repeat,4.0,2011-09-30
-12684,France,Active repeat,6.0,2011-12-02
 14696,United Kingdom,Active repeat,7.0,2011-12-05
 14209,United Kingdom,Active repeat,6.0,2011-11-29
 12928,United Kingdom,Active repeat,5.0,2011-11-04
@@ -842,11 +841,11 @@ customer_id,country,segment,orders,last_order
 12948,United Kingdom,Active repeat,7.0,2011-11-23
 12876,Belgium,Active repeat,2.0,2011-10-13
 17086,United Kingdom,Active repeat,6.0,2011-12-02
+18283,United Kingdom,Active repeat,16.0,2011-12-06
 17597,United Kingdom,Lapsed one-time,1.0,2011-05-10
 14232,United Kingdom,Active repeat,5.0,2011-10-28
 13450,United Kingdom,Active repeat,6.0,2011-11-13
 14001,United Kingdom,Active repeat,3.0,2011-10-25
-18283,United Kingdom,Active repeat,16.0,2011-12-06
 16358,United Kingdom,Active repeat,4.0,2011-12-08
 14640,United Kingdom,Active repeat,6.0,2011-11-15
 16875,United Kingdom,Active repeat,5.0,2011-10-03
@@ -874,6 +873,7 @@ customer_id,country,segment,orders,last_order
 13590,United Kingdom,Active repeat,6.0,2011-11-28
 17090,United Kingdom,Active repeat,7.0,2011-12-05
 15531,United Kingdom,Active repeat,2.0,2011-12-01
+17940,United Kingdom,Active repeat,9.0,2011-10-21
 13593,United Kingdom,Lapsed repeat,5.0,2011-08-23
 17790,United Kingdom,Active repeat,14.0,2011-11-13
 18204,United Kingdom,Active repeat,3.0,2011-09-29
@@ -885,12 +885,12 @@ customer_id,country,segment,orders,last_order
 12501,Germany,Lapsed one-time,1.0,2011-01-07
 14462,United Kingdom,Active repeat,11.0,2011-10-04
 14418,United Kingdom,Active repeat,3.0,2011-12-06
-17490,United Kingdom,Active repeat,7.0,2011-12-09
 14655,United Kingdom,Active repeat,4.0,2011-12-01
+17490,United Kingdom,Active repeat,7.0,2011-12-09
+14653,United Kingdom,Active repeat,7.0,2011-12-08
 14217,United Kingdom,Active repeat,17.0,2011-12-08
 14978,United Kingdom,Active repeat,5.0,2011-09-28
 15493,United Kingdom,Active repeat,5.0,2011-11-07
-14653,United Kingdom,Active repeat,7.0,2011-12-08
 17406,United Kingdom,Lapsed repeat,3.0,2011-01-10
 14285,United Kingdom,Active repeat,4.0,2011-11-18
 14409,United Kingdom,Active repeat,6.0,2011-09-29
@@ -900,11 +900,11 @@ customer_id,country,segment,orders,last_order
 15819,United Kingdom,Active repeat,4.0,2011-10-21
 14250,United Kingdom,Active repeat,3.0,2011-12-02
 14210,United Kingdom,Lapsed repeat,6.0,2011-08-26
-15518,United Kingdom,Active repeat,8.0,2011-10-06
 14730,United Kingdom,Active repeat,8.0,2011-12-08
-13246,United Kingdom,Active repeat,6.0,2011-11-21
 17337,United Kingdom,Lapsed repeat,4.0,2011-07-11
+13246,United Kingdom,Active repeat,6.0,2011-11-21
 16983,United Kingdom,Active repeat,7.0,2011-11-27
+15518,United Kingdom,Active repeat,8.0,2011-10-06
 14934,Channel Islands,Active repeat,2.0,2011-09-19
 15641,United Kingdom,Lapsed repeat,4.0,2011-08-26
 12560,Germany,Active repeat,2.0,2011-12-04
@@ -925,7 +925,6 @@ customer_id,country,segment,orders,last_order
 17870,United Kingdom,Active repeat,12.0,2011-12-07
 13890,United Kingdom,Active repeat,10.0,2011-12-08
 17463,United Kingdom,Active repeat,5.0,2011-11-23
-12963,United Kingdom,Active repeat,8.0,2011-12-01
 17293,United Kingdom,Active repeat,9.0,2011-12-01
 17422,United Kingdom,Active repeat,6.0,2011-11-23
 14472,United Kingdom,Lapsed repeat,8.0,2011-08-28
@@ -936,6 +935,7 @@ customer_id,country,segment,orders,last_order
 15814,United Kingdom,Active repeat,4.0,2011-11-23
 16102,United Kingdom,Active repeat,3.0,2011-10-28
 16455,United Kingdom,Active repeat,7.0,2011-10-07
+12963,United Kingdom,Active repeat,8.0,2011-12-01
 12518,Germany,Active repeat,5.0,2011-12-09
 14216,United Kingdom,Active repeat,4.0,2011-12-06
 17519,United Kingdom,Active repeat,6.0,2011-11-22
@@ -943,13 +943,13 @@ customer_id,country,segment,orders,last_order
 14459,United Kingdom,Lapsed one-time,1.0,2011-07-07
 18287,United Kingdom,Active repeat,3.0,2011-10-28
 15351,United Kingdom,Active repeat,7.0,2011-11-27
+13421,United Kingdom,Active repeat,2.0,2011-10-30
 15021,United Kingdom,Active repeat,9.0,2011-12-01
 16152,United Kingdom,Lapsed one-time,1.0,2011-03-16
 15203,United Kingdom,Active repeat,6.0,2011-11-14
 16153,United Kingdom,Active repeat,5.0,2011-10-21
 16169,United Kingdom,Active repeat,4.0,2011-12-01
 16201,United Kingdom,Active repeat,4.0,2011-12-06
-13421,United Kingdom,Active repeat,2.0,2011-10-30
 17787,United Kingdom,Lapsed repeat,4.0,2011-07-10
 14533,United Kingdom,Active repeat,7.0,2011-11-15
 12584,Italy,Active repeat,9.0,2011-12-06
@@ -988,6 +988,7 @@ customer_id,country,segment,orders,last_order
 12424,Australia,Lapsed repeat,2.0,2011-06-30
 12823,United Kingdom,Active repeat,5.0,2011-09-26
 15220,United Kingdom,Active repeat,6.0,2011-10-19
+17873,United Kingdom,Active repeat,5.0,2011-09-20
 16719,United Kingdom,Active repeat,7.0,2011-11-25
 16474,United Kingdom,Active repeat,7.0,2011-12-02
 13808,United Kingdom,Active repeat,5.0,2011-12-04
@@ -1008,6 +1009,7 @@ customer_id,country,segment,orders,last_order
 13157,United Kingdom,Active repeat,4.0,2011-10-21
 17702,United Kingdom,Active repeat,4.0,2011-11-09
 15267,United Kingdom,Active repeat,5.0,2011-11-17
+17750,United Kingdom,Active repeat,9.0,2011-12-04
 13094,United Kingdom,Active repeat,12.0,2011-11-18
 15947,United Kingdom,Recent one-time,1.0,2011-09-18
 17162,United Kingdom,Active repeat,10.0,2011-11-11
@@ -1016,11 +1018,11 @@ customer_id,country,segment,orders,last_order
 12762,Portugal,Active repeat,2.0,2011-12-02
 13824,United Kingdom,Active repeat,5.0,2011-11-07
 14834,United Kingdom,Active repeat,6.0,2011-11-22
-17750,United Kingdom,Active repeat,9.0,2011-12-04
 12764,Lebanon,Lapsed one-time,1.0,2011-01-27
 16007,United Kingdom,Active repeat,4.0,2011-10-23
 16671,United Kingdom,Active repeat,3.0,2011-11-11
 16775,United Kingdom,Active repeat,11.0,2011-11-29
+16791,United Kingdom,Active repeat,7.0,2011-11-10
 13763,United Kingdom,Recent one-time,1.0,2011-10-07
 15240,United Kingdom,Active repeat,5.0,2011-10-26
 17282,United Kingdom,Lapsed repeat,3.0,2011-08-01
@@ -1030,7 +1032,6 @@ customer_id,country,segment,orders,last_order
 13924,United Kingdom,Active repeat,6.0,2011-12-08
 12843,United Kingdom,Active repeat,8.0,2011-10-05
 17147,United Kingdom,Active repeat,4.0,2011-11-17
-16791,United Kingdom,Active repeat,7.0,2011-11-10
 14245,United Kingdom,Lapsed repeat,2.0,2011-05-04
 16638,United Kingdom,Active repeat,10.0,2011-11-17
 13149,United Kingdom,Active repeat,4.0,2011-11-25
@@ -1050,11 +1051,11 @@ customer_id,country,segment,orders,last_order
 15827,United Kingdom,Active repeat,14.0,2011-09-27
 13750,United Kingdom,Active repeat,5.0,2011-10-17
 13162,United Kingdom,Lapsed repeat,4.0,2011-08-09
+15549,United Kingdom,Active repeat,3.0,2011-09-23
 17813,United Kingdom,Active repeat,5.0,2011-11-25
 15002,United Kingdom,Lapsed repeat,4.0,2011-08-16
 14837,United Kingdom,Active repeat,4.0,2011-09-11
 13647,United Kingdom,Active repeat,4.0,2011-11-30
-15549,United Kingdom,Active repeat,3.0,2011-09-23
 17284,United Kingdom,Active repeat,6.0,2011-10-10
 15024,United Kingdom,Active repeat,10.0,2011-11-30
 12528,Germany,Active repeat,6.0,2011-11-30
@@ -1063,7 +1064,6 @@ customer_id,country,segment,orders,last_order
 14164,United Kingdom,Active repeat,2.0,2011-09-30
 16398,United Kingdom,Lapsed repeat,2.0,2011-07-08
 14759,United Kingdom,Active repeat,3.0,2011-12-05
-17873,United Kingdom,Active repeat,5.0,2011-09-20
 13425,United Kingdom,Lapsed repeat,3.0,2011-08-23
 16515,United Kingdom,Active repeat,5.0,2011-10-18
 12423,Belgium,Active repeat,8.0,2011-12-09
@@ -1083,6 +1083,7 @@ customer_id,country,segment,orders,last_order
 12868,United Kingdom,Lapsed repeat,6.0,2011-06-07
 15791,United Kingdom,Active repeat,2.0,2011-10-27
 16992,United Kingdom,Active repeat,5.0,2011-11-29
+14178,United Kingdom,Active repeat,7.0,2011-12-01
 12457,Switzerland,Active repeat,6.0,2011-10-04
 16466,United Kingdom,Active repeat,7.0,2011-11-06
 14970,United Kingdom,Active repeat,4.0,2011-10-02
@@ -1091,7 +1092,6 @@ customer_id,country,segment,orders,last_order
 13850,United Kingdom,Lapsed one-time,1.0,2011-08-02
 13614,United Kingdom,Active repeat,4.0,2011-11-15
 12393,Australia,Active repeat,4.0,2011-09-28
-14178,United Kingdom,Active repeat,7.0,2011-12-01
 16889,United Kingdom,Lapsed repeat,3.0,2011-05-29
 14587,United Kingdom,Active repeat,9.0,2011-11-21
 18178,United Kingdom,Lapsed repeat,4.0,2011-08-03
@@ -1107,14 +1107,13 @@ customer_id,country,segment,orders,last_order
 15660,United Kingdom,Active repeat,9.0,2011-11-14
 17085,United Kingdom,Lapsed repeat,5.0,2011-08-08
 15117,United Kingdom,Active repeat,5.0,2011-11-25
-15365,United Kingdom,Active repeat,7.0,2011-11-14
 12377,Switzerland,Lapsed repeat,2.0,2011-01-28
 12865,Austria,Active repeat,2.0,2011-11-13
 15611,United Kingdom,Active repeat,11.0,2011-11-30
 13634,United Kingdom,Active repeat,5.0,2011-11-06
+16369,United Kingdom,Active repeat,3.0,2011-11-21
 14441,United Kingdom,Active repeat,4.0,2011-12-09
 14442,Channel Islands,Lapsed repeat,2.0,2011-05-19
-16369,United Kingdom,Active repeat,3.0,2011-11-21
 13659,United Kingdom,Lapsed repeat,2.0,2011-05-18
 16365,United Kingdom,Active repeat,9.0,2011-11-22
 13186,United Kingdom,Active repeat,3.0,2011-10-31
@@ -1122,8 +1121,8 @@ customer_id,country,segment,orders,last_order
 13849,United Kingdom,Active repeat,2.0,2011-10-19
 12877,United Kingdom,Active repeat,12.0,2011-12-06
 17159,United Kingdom,Active repeat,3.0,2011-11-18
-14321,United Kingdom,Active repeat,5.0,2011-11-29
 16283,United Kingdom,Active repeat,5.0,2011-12-04
+14321,United Kingdom,Active repeat,5.0,2011-11-29
 15701,United Kingdom,Active repeat,4.0,2011-12-07
 12371,Switzerland,Recent one-time,1.0,2011-10-11
 14567,United Kingdom,Active repeat,2.0,2011-10-14
@@ -1132,25 +1131,25 @@ customer_id,country,segment,orders,last_order
 16244,United Kingdom,Lapsed repeat,2.0,2011-05-12
 15906,United Kingdom,Active repeat,7.0,2011-11-20
 16066,United Kingdom,Active repeat,5.0,2011-11-23
-17997,United Kingdom,Active repeat,8.0,2011-09-26
 16790,United Kingdom,Active repeat,6.0,2011-12-06
-13213,United Kingdom,Active repeat,5.0,2011-10-14
 13764,United Kingdom,Active repeat,3.0,2011-09-30
+13213,United Kingdom,Active repeat,5.0,2011-10-14
 16748,United Kingdom,Active repeat,5.0,2011-11-22
 15392,United Kingdom,Active repeat,4.0,2011-12-05
 16053,United Kingdom,Active repeat,2.0,2011-11-07
 16434,United Kingdom,Active repeat,7.0,2011-11-10
 12635,Germany,Active repeat,2.0,2011-09-11
 16910,United Kingdom,Active repeat,8.0,2011-12-05
+17837,United Kingdom,Active repeat,8.0,2011-10-28
 12407,Belgium,Active repeat,5.0,2011-10-21
 15265,United Kingdom,Lapsed repeat,2.0,2011-07-11
 15625,United Kingdom,Lapsed repeat,4.0,2011-08-28
 12937,United Kingdom,Active repeat,4.0,2011-11-24
 17152,United Kingdom,Lapsed repeat,3.0,2011-05-29
-17837,United Kingdom,Active repeat,8.0,2011-10-28
+17997,United Kingdom,Active repeat,8.0,2011-09-26
+15532,United Kingdom,Active repeat,4.0,2011-11-14
 15530,United Kingdom,Active repeat,4.0,2011-11-18
 16880,United Kingdom,Active repeat,7.0,2011-11-09
-15532,United Kingdom,Active repeat,4.0,2011-11-14
 16279,United Kingdom,Active repeat,3.0,2011-11-18
 15057,United Kingdom,Lapsed repeat,2.0,2011-03-09
 17002,United Kingdom,Active repeat,3.0,2011-09-15
@@ -1169,22 +1168,22 @@ customer_id,country,segment,orders,last_order
 15916,United Kingdom,Active repeat,8.0,2011-11-23
 15473,United Kingdom,Active repeat,7.0,2011-11-25
 15983,United Kingdom,Active repeat,4.0,2011-11-17
+14704,United Kingdom,Active repeat,7.0,2011-11-20
 16755,United Kingdom,Lapsed repeat,3.0,2011-08-17
 12882,United Kingdom,Active repeat,2.0,2011-11-30
 12530,Germany,Active repeat,4.0,2011-10-11
-14704,United Kingdom,Active repeat,7.0,2011-11-20
 16359,United Kingdom,Active repeat,9.0,2011-12-02
-14875,United Kingdom,Lapsed repeat,2.0,2011-08-24
 12349,Italy,Recent one-time,1.0,2011-11-21
 13309,United Kingdom,Active repeat,5.0,2011-12-02
 14541,United Kingdom,Active repeat,8.0,2011-10-12
 16059,United Kingdom,Active repeat,6.0,2011-10-05
 13110,United Kingdom,Active repeat,7.0,2011-11-08
 14229,United Kingdom,Active repeat,3.0,2011-10-19
+14875,United Kingdom,Lapsed repeat,2.0,2011-08-24
 14233,United Kingdom,Active repeat,4.0,2011-10-21
 16817,United Kingdom,Active repeat,9.0,2011-12-07
-13461,United Kingdom,Active repeat,3.0,2011-11-01
 17073,United Kingdom,Active repeat,4.0,2011-11-22
+13461,United Kingdom,Active repeat,3.0,2011-11-01
 13477,United Kingdom,Active repeat,6.0,2011-11-02
 16016,United Kingdom,Active repeat,8.0,2011-12-06
 12348,Finland,Active repeat,4.0,2011-09-25
@@ -1208,9 +1207,9 @@ customer_id,country,segment,orders,last_order
 17063,United Kingdom,Active repeat,7.0,2011-11-18
 16503,United Kingdom,Lapsed repeat,4.0,2011-08-25
 17288,United Kingdom,Active repeat,7.0,2011-11-30
+16348,United Kingdom,Active repeat,7.0,2011-11-07
 16012,United Kingdom,Active repeat,3.0,2011-11-04
 14901,United Kingdom,Active repeat,9.0,2011-11-28
-16348,United Kingdom,Active repeat,7.0,2011-11-07
 15237,United Kingdom,Active repeat,4.0,2011-12-08
 16394,United Kingdom,Active repeat,5.0,2011-10-14
 12759,Netherlands,Active repeat,3.0,2011-10-18
@@ -1220,11 +1219,11 @@ customer_id,country,segment,orders,last_order
 12947,United Kingdom,Lapsed repeat,6.0,2011-07-19
 16173,United Kingdom,Active repeat,6.0,2011-11-24
 17083,United Kingdom,Lapsed repeat,3.0,2011-08-22
+18116,United Kingdom,Active repeat,8.0,2011-10-03
 14649,United Kingdom,Active repeat,4.0,2011-12-05
 14443,United Kingdom,Active repeat,4.0,2011-10-17
 14741,United Kingdom,Active repeat,6.0,2011-11-28
 15478,United Kingdom,Active repeat,2.0,2011-10-30
-18116,United Kingdom,Active repeat,8.0,2011-10-03
 14019,United Kingdom,Active repeat,3.0,2011-10-24
 18202,United Kingdom,Lapsed repeat,3.0,2011-05-24
 17856,United Kingdom,Active repeat,4.0,2011-12-08
@@ -1254,8 +1253,8 @@ customer_id,country,segment,orders,last_order
 14897,United Kingdom,Active repeat,4.0,2011-12-02
 15095,United Kingdom,Lapsed repeat,4.0,2011-08-28
 16389,United Kingdom,Active repeat,4.0,2011-10-17
-18167,United Kingdom,Active repeat,3.0,2011-11-16
 16726,United Kingdom,Active repeat,5.0,2011-11-13
+18167,United Kingdom,Active repeat,3.0,2011-11-16
 17054,United Kingdom,Active repeat,5.0,2011-11-11
 17204,United Kingdom,Lapsed repeat,4.0,2011-06-17
 14507,United Kingdom,Active repeat,6.0,2011-11-16
@@ -1279,6 +1278,7 @@ customer_id,country,segment,orders,last_order
 17621,United Kingdom,Active repeat,3.0,2011-11-18
 15680,United Kingdom,Active repeat,3.0,2011-11-30
 17932,United Kingdom,Active repeat,3.0,2011-11-10
+15365,United Kingdom,Active repeat,7.0,2011-11-14
 16493,United Kingdom,Active repeat,4.0,2011-09-21
 16295,United Kingdom,Active repeat,4.0,2011-11-30
 13232,United Kingdom,Active repeat,7.0,2011-11-27
@@ -1286,6 +1286,7 @@ customer_id,country,segment,orders,last_order
 13396,United Kingdom,Active repeat,2.0,2011-11-10
 16110,United Kingdom,Active repeat,3.0,2011-10-25
 14591,United Kingdom,Active repeat,4.0,2011-11-24
+15563,United Kingdom,Active repeat,3.0,2011-11-17
 14748,United Kingdom,Active repeat,5.0,2011-11-10
 16083,United Kingdom,Lapsed repeat,2.0,2011-08-31
 14921,United Kingdom,Active repeat,2.0,2011-11-09
@@ -1295,26 +1296,24 @@ customer_id,country,segment,orders,last_order
 18177,United Kingdom,Active repeat,6.0,2011-11-08
 16040,United Kingdom,Active repeat,3.0,2011-10-05
 17004,United Kingdom,Active repeat,2.0,2011-10-24
-15563,United Kingdom,Active repeat,3.0,2011-11-17
 13501,Switzerland,Lapsed one-time,1.0,2011-02-24
 13328,United Kingdom,Lapsed one-time,1.0,2011-01-27
 14477,United Kingdom,Active repeat,4.0,2011-11-20
 12576,Poland,Active repeat,5.0,2011-11-04
+14071,United Kingdom,Active repeat,8.0,2011-12-06
 17919,United Kingdom,Recent one-time,1.0,2011-09-12
 15813,United Kingdom,Lapsed repeat,2.0,2011-05-16
 12620,France,Active repeat,3.0,2011-11-25
 16370,United Kingdom,Active repeat,4.0,2011-09-18
-13012,United Kingdom,Active repeat,8.0,2011-11-30
 12919,United Kingdom,Active repeat,6.0,2011-12-01
 16464,United Kingdom,Active repeat,3.0,2011-11-20
+13012,United Kingdom,Active repeat,8.0,2011-11-30
 17961,United Kingdom,Active repeat,39.0,2011-11-18
-17095,United Kingdom,Active repeat,3.0,2011-11-17
 12783,Portugal,Active repeat,4.0,2011-12-07
 16929,United Kingdom,Active repeat,7.0,2011-12-06
 16224,United Kingdom,Active repeat,4.0,2011-10-13
 16120,United Kingdom,Active repeat,4.0,2011-10-11
 16744,United Kingdom,Active repeat,7.0,2011-11-28
-14071,United Kingdom,Active repeat,8.0,2011-12-06
 13168,United Kingdom,Active repeat,4.0,2011-11-03
 14856,United Kingdom,Active repeat,3.0,2011-11-03
 14297,United Kingdom,Active repeat,4.0,2011-11-22
@@ -1390,6 +1389,7 @@ customer_id,country,segment,orders,last_order
 14684,United Kingdom,Active repeat,5.0,2011-11-14
 13158,United Kingdom,Lapsed repeat,4.0,2011-09-06
 17320,United Kingdom,Lapsed repeat,3.0,2011-08-31
+13208,United Kingdom,Active repeat,5.0,2011-10-11
 15605,United Kingdom,Active repeat,5.0,2011-11-03
 12997,United Kingdom,Active repeat,4.0,2011-11-17
 12372,Denmark,Active repeat,3.0,2011-09-29
@@ -1398,7 +1398,6 @@ customer_id,country,segment,orders,last_order
 15145,United Kingdom,Active repeat,4.0,2011-12-05
 14898,United Kingdom,Active repeat,6.0,2011-11-16
 12611,Italy,Recent one-time,1.0,2011-10-18
-13208,United Kingdom,Active repeat,5.0,2011-10-11
 16612,United Kingdom,Active repeat,4.0,2011-11-07
 17800,United Kingdom,Active repeat,9.0,2011-11-02
 12516,Germany,Active repeat,2.0,2011-09-23
@@ -1408,7 +1407,6 @@ customer_id,country,segment,orders,last_order
 17653,United Kingdom,Active repeat,4.0,2011-11-03
 13752,United Kingdom,Lapsed repeat,6.0,2011-08-07
 15306,United Kingdom,Active repeat,3.0,2011-10-06
-13564,United Kingdom,Lapsed repeat,2.0,2010-12-20
 16794,United Kingdom,Active repeat,10.0,2011-12-08
 12526,Germany,Active repeat,3.0,2011-12-09
 16639,United Kingdom,Active repeat,3.0,2011-11-08
@@ -1463,9 +1461,9 @@ customer_id,country,segment,orders,last_order
 18168,United Kingdom,Lapsed repeat,6.0,2011-06-16
 13772,United Kingdom,Active repeat,3.0,2011-11-06
 13486,United Kingdom,Active repeat,3.0,2011-09-22
+14723,United Kingdom,Active repeat,6.0,2011-11-29
 16807,United Kingdom,Lapsed repeat,3.0,2011-07-20
 15737,United Kingdom,Active repeat,8.0,2011-11-25
-14723,United Kingdom,Active repeat,6.0,2011-11-29
 17302,United Kingdom,Active repeat,5.0,2011-11-25
 16086,United Kingdom,Active repeat,5.0,2011-10-11
 12842,United Kingdom,Active repeat,2.0,2011-09-30
@@ -1490,6 +1488,7 @@ customer_id,country,segment,orders,last_order
 17966,United Kingdom,Active repeat,5.0,2011-11-02
 14971,United Kingdom,Active repeat,3.0,2011-11-04
 14161,United Kingdom,Lapsed repeat,3.0,2011-05-08
+17609,United Kingdom,Active repeat,5.0,2011-10-30
 14708,United Kingdom,Active repeat,3.0,2011-12-07
 16225,United Kingdom,Active repeat,5.0,2011-10-26
 13211,United Kingdom,Active repeat,3.0,2011-11-29
@@ -1498,8 +1497,8 @@ customer_id,country,segment,orders,last_order
 13476,United Kingdom,Lapsed repeat,2.0,2011-06-14
 12676,Sweden,Active repeat,6.0,2011-11-15
 15489,United Kingdom,Active repeat,3.0,2011-11-17
-17609,United Kingdom,Active repeat,5.0,2011-10-30
 14744,United Kingdom,Active repeat,7.0,2011-11-23
+17095,United Kingdom,Active repeat,3.0,2011-11-17
 18189,United Kingdom,Active repeat,2.0,2011-09-23
 13310,United Kingdom,Active repeat,3.0,2011-11-11
 14561,United Kingdom,Active repeat,3.0,2011-09-25
@@ -1513,15 +1512,15 @@ customer_id,country,segment,orders,last_order
 16049,United Kingdom,Active repeat,3.0,2011-10-30
 15712,United Kingdom,Active repeat,5.0,2011-11-30
 13467,United Kingdom,Active repeat,2.0,2011-11-29
+13521,United Kingdom,Active repeat,3.0,2011-12-08
 15745,United Kingdom,Active repeat,4.0,2011-11-20
 13635,United Kingdom,Recent one-time,1.0,2011-10-03
+17522,United Kingdom,Active repeat,5.0,2011-12-08
 13761,United Kingdom,Active repeat,2.0,2011-10-20
 14212,United Kingdom,Recent one-time,1.0,2011-09-11
-13521,United Kingdom,Active repeat,3.0,2011-12-08
 16200,United Kingdom,Active repeat,2.0,2011-12-05
 15436,United Kingdom,Active repeat,3.0,2011-11-27
 14948,United Kingdom,Active repeat,6.0,2011-11-16
-17522,United Kingdom,Active repeat,5.0,2011-12-08
 13610,United Kingdom,Active repeat,7.0,2011-11-27
 17277,United Kingdom,Lapsed repeat,2.0,2011-04-26
 14411,United Kingdom,Lapsed one-time,1.0,2011-02-02
@@ -1565,7 +1564,6 @@ customer_id,country,segment,orders,last_order
 13639,United Kingdom,Recent one-time,1.0,2011-09-26
 18221,United Kingdom,Active repeat,5.0,2011-11-17
 16416,United Kingdom,Active repeat,3.0,2011-11-13
-13235,United Kingdom,Lapsed one-time,1.0,2011-05-11
 12630,Finland,Active repeat,2.0,2011-11-30
 13253,United Kingdom,Lapsed repeat,2.0,2011-07-06
 17033,United Kingdom,Active repeat,3.0,2011-09-14
@@ -1590,17 +1588,18 @@ customer_id,country,segment,orders,last_order
 12936,United Kingdom,Active repeat,4.0,2011-11-22
 14775,United Kingdom,Active repeat,3.0,2011-10-12
 16229,United Kingdom,Active repeat,2.0,2011-09-13
+14446,United Kingdom,Active repeat,4.0,2011-12-09
 14817,United Kingdom,Lapsed repeat,2.0,2011-05-23
+12849,United Kingdom,Active repeat,2.0,2011-11-08
 14224,United Kingdom,Lapsed repeat,4.0,2011-08-21
 16174,United Kingdom,Lapsed repeat,3.0,2011-08-05
 16160,United Kingdom,Active repeat,2.0,2011-10-05
 12657,France,Active repeat,4.0,2011-11-28
-15329,United Kingdom,Active repeat,3.0,2011-10-31
 13455,United Kingdom,Active repeat,2.0,2011-11-15
 14631,United Kingdom,Active repeat,3.0,2011-10-20
 13429,United Kingdom,Active repeat,4.0,2011-11-29
 12507,Spain,Lapsed repeat,3.0,2011-07-28
-14446,United Kingdom,Active repeat,4.0,2011-12-09
+15329,United Kingdom,Active repeat,3.0,2011-10-31
 13867,United Kingdom,Active repeat,3.0,2011-11-08
 12710,Germany,Lapsed repeat,3.0,2011-09-04
 14083,United Kingdom,Active repeat,9.0,2011-12-05
@@ -1620,7 +1619,6 @@ customer_id,country,segment,orders,last_order
 12640,France,Active repeat,3.0,2011-11-16
 17594,United Kingdom,Active repeat,2.0,2011-09-15
 17096,United Kingdom,Active repeat,4.0,2011-11-24
-12849,United Kingdom,Active repeat,2.0,2011-11-08
 17951,United Kingdom,Active repeat,3.0,2011-10-31
 14514,United Kingdom,Active repeat,3.0,2011-10-09
 13410,United Kingdom,Active repeat,5.0,2011-11-15
@@ -1687,13 +1685,12 @@ customer_id,country,segment,orders,last_order
 14629,United Kingdom,Active repeat,2.0,2011-12-05
 15289,United Kingdom,Active repeat,3.0,2011-11-10
 14256,United Kingdom,Lapsed repeat,2.0,2011-03-24
-16027,United Kingdom,Lapsed repeat,6.0,2011-09-09
 15787,United Kingdom,Active repeat,3.0,2011-11-13
 13655,United Kingdom,Lapsed repeat,2.0,2011-08-17
 14532,United Kingdom,Lapsed repeat,4.0,2011-04-17
-18133,United Kingdom,Lapsed one-time,1.0,2011-05-11
 16934,United Kingdom,Active repeat,2.0,2011-10-16
 17618,United Kingdom,Active repeat,3.0,2011-12-04
+12924,United Kingdom,Active repeat,4.0,2011-09-12
 16907,United Kingdom,Active repeat,5.0,2011-11-10
 12358,Austria,Active repeat,2.0,2011-12-08
 15201,United Kingdom,Active repeat,5.0,2011-09-13
@@ -1705,17 +1702,16 @@ customer_id,country,segment,orders,last_order
 13122,United Kingdom,Lapsed repeat,2.0,2011-09-06
 16551,United Kingdom,Lapsed repeat,3.0,2011-09-05
 13934,United Kingdom,Lapsed one-time,1.0,2011-03-21
-12924,United Kingdom,Active repeat,4.0,2011-09-12
 15576,United Kingdom,Recent one-time,1.0,2011-11-02
 15312,United Kingdom,Active repeat,4.0,2011-09-25
 17018,United Kingdom,Active repeat,2.0,2011-10-30
 14140,United Kingdom,Active repeat,2.0,2011-12-06
 13075,United Kingdom,Lapsed one-time,1.0,2011-08-02
 12822,United Kingdom,Active repeat,2.0,2011-09-30
+16511,United Kingdom,Active repeat,3.0,2011-11-18
 14015,United Kingdom,Recent one-time,1.0,2011-10-18
 14712,United Kingdom,Active repeat,3.0,2011-11-10
 15707,United Kingdom,Active repeat,4.0,2011-11-04
-16511,United Kingdom,Active repeat,3.0,2011-11-18
 17236,United Kingdom,Active repeat,6.0,2011-11-27
 13549,United Kingdom,Active repeat,7.0,2011-11-14
 15253,United Kingdom,Active repeat,5.0,2011-11-23
@@ -1741,13 +1737,13 @@ customer_id,country,segment,orders,last_order
 12679,France,Active repeat,4.0,2011-10-12
 18194,United Kingdom,Recent one-time,1.0,2011-09-18
 15865,United Kingdom,Active repeat,3.0,2011-10-30
+17323,United Kingdom,Active repeat,7.0,2011-11-24
 15211,United Kingdom,Active repeat,2.0,2011-10-10
 15079,United Kingdom,Lapsed repeat,4.0,2011-05-11
 13363,United Kingdom,Active repeat,2.0,2011-11-22
 14081,United Kingdom,Lapsed repeat,2.0,2011-02-10
 16361,United Kingdom,Active repeat,4.0,2011-11-30
 13515,United Kingdom,Active repeat,4.0,2011-09-28
-17323,United Kingdom,Active repeat,7.0,2011-11-24
 15255,United Kingdom,Recent one-time,1.0,2011-10-04
 14240,United Kingdom,Active repeat,2.0,2011-11-09
 14344,United Kingdom,Lapsed repeat,8.0,2011-08-04
@@ -1761,9 +1757,9 @@ customer_id,country,segment,orders,last_order
 15822,United Kingdom,Active repeat,2.0,2011-12-06
 17704,United Kingdom,Lapsed repeat,2.0,2011-06-24
 15799,United Kingdom,Active repeat,3.0,2011-09-25
+15907,United Kingdom,Active repeat,3.0,2011-12-06
 14359,United Kingdom,Active repeat,3.0,2011-11-20
 18236,United Kingdom,Active repeat,6.0,2011-11-10
-15907,United Kingdom,Active repeat,3.0,2011-12-06
 13037,United Kingdom,Lapsed repeat,3.0,2011-07-24
 15076,United Kingdom,Lapsed one-time,1.0,2011-06-20
 14141,United Kingdom,Active repeat,4.0,2011-12-07
@@ -1781,10 +1777,9 @@ customer_id,country,segment,orders,last_order
 13376,United Kingdom,Lapsed repeat,3.0,2011-09-01
 13203,United Kingdom,Active repeat,4.0,2011-11-30
 17886,United Kingdom,Active repeat,3.0,2011-11-08
-16900,United Kingdom,Active repeat,3.0,2011-11-23
-14912,Italy,Active repeat,2.0,2011-11-23
 15208,United Kingdom,Active repeat,5.0,2011-12-08
 14715,United Kingdom,Active repeat,4.0,2011-11-15
+14623,United Kingdom,Active repeat,5.0,2011-11-07
 14597,United Kingdom,Active repeat,2.0,2011-11-28
 17109,United Kingdom,Active repeat,6.0,2011-11-10
 16567,United Kingdom,Lapsed repeat,2.0,2011-05-29
@@ -1794,7 +1789,6 @@ customer_id,country,segment,orders,last_order
 12815,Poland,Lapsed repeat,2.0,2011-07-15
 13662,United Kingdom,Active repeat,3.0,2011-09-15
 12940,United Kingdom,Active repeat,2.0,2011-10-16
-14623,United Kingdom,Active repeat,5.0,2011-11-07
 16266,United Kingdom,Active repeat,7.0,2011-09-27
 17649,United Kingdom,Lapsed one-time,1.0,2011-07-24
 16221,United Kingdom,Active repeat,3.0,2011-11-03
@@ -1810,20 +1804,22 @@ customer_id,country,segment,orders,last_order
 14193,United Kingdom,Active repeat,2.0,2011-10-03
 15022,United Kingdom,Active repeat,4.0,2011-11-28
 16070,United Kingdom,Active repeat,2.0,2011-11-17
+16027,United Kingdom,Lapsed repeat,6.0,2011-09-09
 16020,United Kingdom,Active repeat,3.0,2011-11-23
 18096,United Kingdom,Active repeat,3.0,2011-11-28
 14625,United Kingdom,Lapsed repeat,2.0,2011-05-27
 16235,United Kingdom,Active repeat,4.0,2011-10-30
 13846,United Kingdom,Active repeat,3.0,2011-11-15
-16347,United Kingdom,Active repeat,2.0,2011-11-28
-16877,United Kingdom,Active repeat,6.0,2011-11-27
 13991,United Kingdom,Active repeat,6.0,2011-11-27
-14803,United Kingdom,Lapsed repeat,3.0,2011-06-30
+16347,United Kingdom,Active repeat,2.0,2011-11-28
 13221,United Kingdom,Lapsed repeat,2.0,2011-04-13
+16877,United Kingdom,Active repeat,6.0,2011-11-27
+14803,United Kingdom,Lapsed repeat,3.0,2011-06-30
 12847,United Kingdom,Recent one-time,1.0,2011-11-17
 17624,United Kingdom,Active repeat,2.0,2011-11-25
 16801,United Kingdom,Lapsed repeat,4.0,2011-06-29
 12878,United Kingdom,Lapsed repeat,2.0,2011-04-17
+14912,Italy,Active repeat,2.0,2011-11-23
 14862,United Kingdom,Active repeat,2.0,2011-11-14
 12541,Spain,Active repeat,3.0,2011-11-10
 17076,United Kingdom,Active repeat,3.0,2011-11-03
@@ -1847,8 +1843,8 @@ customer_id,country,segment,orders,last_order
 14231,United Kingdom,Lapsed repeat,3.0,2011-06-09
 13893,United Kingdom,Lapsed one-time,1.0,2011-02-15
 17921,United Kingdom,Active repeat,4.0,2011-10-06
-13220,United Kingdom,Active repeat,4.0,2011-09-22
 17759,United Kingdom,Active repeat,3.0,2011-11-22
+13220,United Kingdom,Active repeat,4.0,2011-09-22
 17169,United Kingdom,Active repeat,2.0,2011-10-13
 16943,United Kingdom,Lapsed repeat,3.0,2011-05-12
 16560,United Kingdom,Active repeat,2.0,2011-11-13
@@ -1872,8 +1868,8 @@ customer_id,country,segment,orders,last_order
 14499,United Kingdom,Active repeat,3.0,2011-11-13
 17115,United Kingdom,Active repeat,3.0,2011-12-01
 13707,United Kingdom,Lapsed repeat,2.0,2011-03-17
-15644,United Kingdom,Lapsed repeat,4.0,2011-06-26
 13637,United Kingdom,Active repeat,3.0,2011-10-18
+15644,United Kingdom,Lapsed repeat,4.0,2011-06-26
 13929,United Kingdom,Lapsed repeat,2.0,2011-06-23
 16164,United Kingdom,Active repeat,3.0,2011-11-22
 18265,United Kingdom,Active repeat,2.0,2011-09-28
@@ -1889,6 +1885,7 @@ customer_id,country,segment,orders,last_order
 13336,United Kingdom,Recent one-time,1.0,2011-09-23
 12713,Germany,Recent one-time,1.0,2011-12-09
 15990,United Kingdom,Active repeat,2.0,2011-10-26
+13167,United Kingdom,Active repeat,4.0,2011-11-21
 12680,France,Active repeat,4.0,2011-12-09
 13016,United Kingdom,Active repeat,3.0,2011-09-27
 12652,France,Lapsed one-time,1.0,2011-01-12
@@ -1905,7 +1902,6 @@ customer_id,country,segment,orders,last_order
 14644,United Kingdom,Active repeat,2.0,2011-10-03
 17797,United Kingdom,Active repeat,3.0,2011-11-17
 16092,United Kingdom,Lapsed repeat,3.0,2011-08-17
-13167,United Kingdom,Active repeat,4.0,2011-11-21
 13212,United Kingdom,Active repeat,3.0,2011-11-20
 14815,United Kingdom,Active repeat,2.0,2011-11-03
 17414,United Kingdom,Active repeat,2.0,2011-10-27
@@ -1939,6 +1935,7 @@ customer_id,country,segment,orders,last_order
 15239,United Kingdom,Active repeat,2.0,2011-11-29
 17268,United Kingdom,Lapsed repeat,4.0,2011-08-24
 17466,United Kingdom,Active repeat,2.0,2011-11-29
+16806,United Kingdom,Lapsed repeat,4.0,2011-08-28
 18136,United Kingdom,Active repeat,3.0,2011-10-07
 15599,United Kingdom,Active repeat,2.0,2011-11-13
 12694,France,Active repeat,2.0,2011-09-30
@@ -1947,6 +1944,7 @@ customer_id,country,segment,orders,last_order
 17425,United Kingdom,Active repeat,2.0,2011-11-20
 16036,United Kingdom,Active repeat,2.0,2011-09-13
 15568,United Kingdom,Active repeat,3.0,2011-12-07
+16205,United Kingdom,Active repeat,4.0,2011-11-09
 14550,United Kingdom,Active repeat,2.0,2011-11-29
 14883,United Kingdom,Active repeat,6.0,2011-11-21
 18104,United Kingdom,Recent one-time,1.0,2011-11-02
@@ -1954,7 +1952,6 @@ customer_id,country,segment,orders,last_order
 13730,United Kingdom,Lapsed repeat,2.0,2011-07-27
 12772,Portugal,Recent one-time,1.0,2011-10-11
 13030,United Kingdom,Active repeat,2.0,2011-11-28
-16205,United Kingdom,Active repeat,4.0,2011-11-09
 16725,United Kingdom,Lapsed repeat,6.0,2011-02-10
 14976,United Kingdom,Active repeat,6.0,2011-10-13
 17146,United Kingdom,Lapsed repeat,3.0,2011-08-26
@@ -1979,11 +1976,11 @@ customer_id,country,segment,orders,last_order
 12697,Sweden,Active repeat,3.0,2011-11-11
 14756,United Kingdom,Recent one-time,1.0,2011-11-24
 12976,United Kingdom,Lapsed one-time,1.0,2011-05-12
-16806,United Kingdom,Lapsed repeat,4.0,2011-08-28
 17461,United Kingdom,Active repeat,3.0,2011-11-17
 15074,United Kingdom,Lapsed one-time,1.0,2011-08-26
 17034,United Kingdom,Active repeat,3.0,2011-11-23
 16146,United Kingdom,Lapsed repeat,3.0,2011-07-05
+17692,United Kingdom,Lapsed repeat,4.0,2011-08-04
 16256,United Kingdom,Lapsed one-time,1.0,2011-03-18
 13575,United Kingdom,Active repeat,5.0,2011-11-16
 16770,United Kingdom,Active repeat,5.0,2011-10-13
@@ -2007,21 +2004,21 @@ customer_id,country,segment,orders,last_order
 13370,United Kingdom,Lapsed one-time,1.0,2010-12-03
 18062,United Kingdom,Lapsed repeat,3.0,2011-06-19
 16023,United Kingdom,Active repeat,3.0,2011-10-24
-15584,United Kingdom,Active repeat,4.0,2011-11-16
-17692,United Kingdom,Lapsed repeat,4.0,2011-08-04
-14869,United Kingdom,Active repeat,2.0,2011-12-01
-15581,United Kingdom,Lapsed repeat,10.0,2011-07-06
 15525,United Kingdom,Active repeat,3.0,2011-12-07
+15584,United Kingdom,Active repeat,4.0,2011-11-16
+14869,United Kingdom,Active repeat,2.0,2011-12-01
 15274,United Kingdom,Active repeat,2.0,2011-12-05
 12535,France,Lapsed repeat,2.0,2011-09-09
 17029,United Kingdom,Lapsed repeat,2.0,2011-08-21
 12628,Germany,Active repeat,3.0,2011-12-05
+18133,United Kingdom,Lapsed one-time,1.0,2011-05-11
 15330,United Kingdom,Active repeat,2.0,2011-11-07
 15757,United Kingdom,Active repeat,2.0,2011-10-05
 18035,United Kingdom,Active repeat,3.0,2011-11-04
 13169,United Kingdom,Active repeat,2.0,2011-10-07
 13147,United Kingdom,Active repeat,4.0,2011-11-29
 17761,United Kingdom,Recent one-time,1.0,2011-11-07
+17979,United Kingdom,Active repeat,4.0,2011-11-04
 13416,United Kingdom,Active repeat,2.0,2011-10-27
 17642,United Kingdom,Lapsed repeat,2.0,2011-08-12
 15855,United Kingdom,Lapsed repeat,5.0,2011-07-26
@@ -2030,7 +2027,6 @@ customer_id,country,segment,orders,last_order
 13249,United Kingdom,Lapsed repeat,3.0,2011-09-08
 14127,United Kingdom,Lapsed repeat,3.0,2011-08-09
 16136,United Kingdom,Active repeat,3.0,2011-10-11
-17979,United Kingdom,Active repeat,4.0,2011-11-04
 16140,United Kingdom,Active repeat,2.0,2011-10-05
 12453,Austria,Lapsed one-time,1.0,2011-07-28
 12723,France,Active repeat,5.0,2011-12-06
@@ -2049,7 +2045,6 @@ customer_id,country,segment,orders,last_order
 17812,United Kingdom,Active repeat,4.0,2011-11-27
 17472,United Kingdom,Lapsed repeat,3.0,2011-06-01
 15800,United Kingdom,Lapsed repeat,2.0,2011-08-24
-13623,United Kingdom,Active repeat,5.0,2011-11-09
 17884,United Kingdom,Active repeat,4.0,2011-12-06
 12925,United Kingdom,Active repeat,2.0,2011-12-05
 15053,United Kingdom,Active repeat,3.0,2011-12-05
@@ -2060,8 +2055,8 @@ customer_id,country,segment,orders,last_order
 14880,United Kingdom,Active repeat,3.0,2011-09-23
 17796,United Kingdom,Active repeat,4.0,2011-10-30
 18085,United Kingdom,Lapsed repeat,2.0,2011-01-13
-12735,France,Lapsed repeat,2.0,2011-01-28
 16015,United Kingdom,Active repeat,3.0,2011-12-06
+12735,France,Lapsed repeat,2.0,2011-01-28
 17502,United Kingdom,Active repeat,4.0,2011-11-30
 13799,United Kingdom,Lapsed repeat,2.0,2011-08-15
 14111,United Kingdom,Active repeat,4.0,2011-11-25
@@ -2071,7 +2066,6 @@ customer_id,country,segment,orders,last_order
 18196,United Kingdom,Lapsed repeat,2.0,2011-09-05
 14009,United Kingdom,Lapsed repeat,2.0,2011-05-25
 14959,United Kingdom,Active repeat,4.0,2011-10-06
-15181,United Kingdom,Active repeat,3.0,2011-10-04
 16122,United Kingdom,Active repeat,4.0,2011-09-27
 12422,Australia,Lapsed repeat,3.0,2011-09-05
 14222,United Kingdom,Lapsed one-time,1.0,2011-06-15
@@ -2083,6 +2077,7 @@ customer_id,country,segment,orders,last_order
 18082,United Kingdom,Recent one-time,1.0,2011-11-14
 13238,United Kingdom,Active repeat,4.0,2011-11-22
 15304,United Kingdom,Active repeat,8.0,2011-10-10
+15181,United Kingdom,Active repeat,3.0,2011-10-04
 13524,United Kingdom,Active repeat,5.0,2011-10-30
 16872,United Kingdom,Active repeat,3.0,2011-09-23
 16642,United Kingdom,Active repeat,2.0,2011-12-05
@@ -2093,8 +2088,8 @@ customer_id,country,segment,orders,last_order
 16377,United Kingdom,Lapsed one-time,1.0,2011-03-17
 12413,France,Active repeat,3.0,2011-10-04
 15626,United Kingdom,Active repeat,2.0,2011-09-26
-15574,United Kingdom,Lapsed repeat,4.0,2011-06-15
 18156,United Kingdom,Active repeat,2.0,2011-11-27
+15574,United Kingdom,Lapsed repeat,4.0,2011-06-15
 12942,United Kingdom,Lapsed repeat,3.0,2011-07-31
 13607,United Kingdom,Recent one-time,1.0,2011-10-30
 13325,United Kingdom,Recent one-time,1.0,2011-09-19
@@ -2124,6 +2119,7 @@ customer_id,country,segment,orders,last_order
 13596,United Kingdom,Active repeat,2.0,2011-12-04
 15700,United Kingdom,Lapsed repeat,2.0,2011-06-20
 14720,United Kingdom,Active repeat,3.0,2011-12-04
+13240,United Kingdom,Lapsed repeat,4.0,2011-09-04
 17423,United Kingdom,Active repeat,2.0,2011-10-24
 14198,United Kingdom,Active repeat,4.0,2011-11-21
 17462,United Kingdom,Active repeat,2.0,2011-10-10
@@ -2155,12 +2151,13 @@ customer_id,country,segment,orders,last_order
 15031,United Kingdom,Active repeat,4.0,2011-12-05
 14548,United Kingdom,Lapsed repeat,2.0,2011-07-12
 17523,United Kingdom,Active repeat,4.0,2011-11-28
+13623,United Kingdom,Active repeat,5.0,2011-11-09
 13430,United Kingdom,Active repeat,2.0,2011-11-21
 12468,Germany,Lapsed repeat,2.0,2011-06-05
 16056,United Kingdom,Recent one-time,1.0,2011-10-25
 15571,United Kingdom,Active repeat,4.0,2011-11-28
 16969,United Kingdom,Active repeat,3.0,2011-10-31
-13240,United Kingdom,Lapsed repeat,4.0,2011-09-04
+15098,United Kingdom,Lapsed repeat,3.0,2011-06-10
 16573,United Kingdom,Active repeat,2.0,2011-09-16
 16495,United Kingdom,Active repeat,3.0,2011-12-06
 17777,United Kingdom,Active repeat,3.0,2011-11-15
@@ -2170,7 +2167,6 @@ customer_id,country,segment,orders,last_order
 14044,United Kingdom,Active repeat,4.0,2011-11-13
 15651,United Kingdom,Active repeat,3.0,2011-11-03
 15038,United Kingdom,Active repeat,6.0,2011-10-12
-16444,United Kingdom,Active repeat,4.0,2011-10-24
 14855,United Kingdom,Lapsed repeat,2.0,2011-08-12
 14829,United Kingdom,Active repeat,4.0,2011-11-10
 17312,United Kingdom,Lapsed repeat,3.0,2011-07-24
@@ -2185,8 +2181,9 @@ customer_id,country,segment,orders,last_order
 16554,United Kingdom,Active repeat,3.0,2011-10-28
 13417,United Kingdom,Active repeat,2.0,2011-12-05
 13318,United Kingdom,Active repeat,3.0,2011-12-08
-12421,Spain,Active repeat,4.0,2011-11-24
 17515,United Kingdom,Active repeat,4.0,2011-11-08
+16444,United Kingdom,Active repeat,4.0,2011-10-24
+12421,Spain,Active repeat,4.0,2011-11-24
 18160,United Kingdom,Active repeat,2.0,2011-10-13
 14754,United Kingdom,Active repeat,2.0,2011-10-26
 16014,United Kingdom,Active repeat,3.0,2011-11-02
@@ -2220,11 +2217,12 @@ customer_id,country,segment,orders,last_order
 13388,United Kingdom,Lapsed repeat,2.0,2011-07-31
 15028,United Kingdom,Active repeat,4.0,2011-12-01
 12461,Switzerland,Lapsed one-time,1.0,2011-07-08
-14036,United Kingdom,Lapsed one-time,1.0,2011-02-28
 15402,United Kingdom,Lapsed repeat,2.0,2011-07-14
+14036,United Kingdom,Lapsed one-time,1.0,2011-02-28
 17994,United Kingdom,Lapsed repeat,4.0,2011-08-10
 16469,United Kingdom,Active repeat,4.0,2011-11-16
 16750,United Kingdom,Active repeat,5.0,2011-10-26
+13564,United Kingdom,Lapsed repeat,2.0,2010-12-20
 16431,United Kingdom,Lapsed repeat,3.0,2011-05-10
 15258,United Kingdom,Lapsed repeat,2.0,2011-06-24
 12374,Austria,Recent one-time,1.0,2011-11-14
@@ -2238,6 +2236,7 @@ customer_id,country,segment,orders,last_order
 13546,United Kingdom,Active repeat,3.0,2011-11-27
 16141,United Kingdom,Recent one-time,1.0,2011-09-12
 16613,United Kingdom,Recent one-time,1.0,2011-09-30
+13301,United Kingdom,Lapsed repeat,4.0,2011-08-28
 13496,United Kingdom,Active repeat,2.0,2011-11-29
 16268,United Kingdom,Active repeat,2.0,2011-09-29
 14593,United Kingdom,Active repeat,3.0,2011-11-18
@@ -2254,8 +2253,8 @@ customer_id,country,segment,orders,last_order
 15073,United Kingdom,Active repeat,3.0,2011-11-30
 18149,United Kingdom,Active repeat,3.0,2011-10-20
 15232,United Kingdom,Lapsed repeat,2.0,2011-08-18
-16109,United Kingdom,Lapsed repeat,2.0,2011-05-05
 15645,United Kingdom,Recent one-time,1.0,2011-11-21
+16109,United Kingdom,Lapsed repeat,2.0,2011-05-05
 14152,United Kingdom,Active repeat,2.0,2011-09-25
 13731,United Kingdom,Lapsed repeat,2.0,2011-05-04
 15795,United Kingdom,Lapsed one-time,1.0,2011-07-13
@@ -2286,7 +2285,6 @@ customer_id,country,segment,orders,last_order
 14609,United Kingdom,Active repeat,4.0,2011-09-28
 18183,United Kingdom,Lapsed repeat,2.0,2011-04-26
 12420,Cyprus,Recent one-time,1.0,2011-10-07
-13301,United Kingdom,Lapsed repeat,4.0,2011-08-28
 18211,United Kingdom,Active repeat,5.0,2011-11-14
 12872,United Kingdom,Lapsed repeat,2.0,2011-01-17
 13023,United Kingdom,Active repeat,2.0,2011-10-06
@@ -2307,6 +2305,7 @@ customer_id,country,segment,orders,last_order
 16654,United Kingdom,Lapsed repeat,4.0,2011-07-21
 16763,United Kingdom,Lapsed one-time,1.0,2011-05-25
 13558,United Kingdom,Active repeat,4.0,2011-12-04
+16788,United Kingdom,Lapsed repeat,2.0,2011-08-08
 14108,United Kingdom,Active repeat,2.0,2011-11-09
 13959,United Kingdom,Active repeat,3.0,2011-09-21
 12917,United Kingdom,Lapsed one-time,1.0,2011-08-03
@@ -2315,7 +2314,7 @@ customer_id,country,segment,orders,last_order
 17119,United Kingdom,Active repeat,2.0,2011-12-06
 13314,United Kingdom,Active repeat,3.0,2011-12-08
 16116,United Kingdom,Lapsed one-time,1.0,2011-05-12
-16788,United Kingdom,Lapsed repeat,2.0,2011-08-08
+15573,United Kingdom,Active repeat,2.0,2011-11-08
 13276,United Kingdom,Active repeat,2.0,2011-10-07
 14133,United Kingdom,Lapsed repeat,3.0,2011-08-02
 13270,United Kingdom,Lapsed one-time,1.0,2010-12-08
@@ -2323,7 +2322,6 @@ customer_id,country,segment,orders,last_order
 14882,United Kingdom,Active repeat,2.0,2011-11-13
 16203,United Kingdom,Active repeat,4.0,2011-10-12
 15624,United Kingdom,Lapsed repeat,4.0,2011-08-15
-14410,United Kingdom,Lapsed repeat,9.0,2011-09-08
 17351,United Kingdom,Active repeat,3.0,2011-11-03
 17890,United Kingdom,Lapsed repeat,2.0,2011-01-21
 12616,France,Lapsed repeat,2.0,2011-09-05
@@ -2336,9 +2334,8 @@ customer_id,country,segment,orders,last_order
 13557,United Kingdom,Active repeat,2.0,2011-11-11
 15762,United Kingdom,Active repeat,2.0,2011-10-05
 17867,United Kingdom,Active repeat,6.0,2011-11-09
-15573,United Kingdom,Active repeat,2.0,2011-11-08
-16838,United Kingdom,Lapsed repeat,2.0,2011-05-26
 15969,United Kingdom,Active repeat,3.0,2011-12-07
+16838,United Kingdom,Lapsed repeat,2.0,2011-05-26
 13427,United Kingdom,Active repeat,3.0,2011-11-20
 18232,United Kingdom,Active repeat,4.0,2011-09-19
 12427,Germany,Active repeat,3.0,2011-11-18
@@ -2360,6 +2357,7 @@ customer_id,country,segment,orders,last_order
 14323,United Kingdom,Lapsed repeat,2.0,2011-08-17
 15303,United Kingdom,Lapsed one-time,1.0,2011-02-22
 14176,United Kingdom,Lapsed repeat,4.0,2011-02-15
+14410,United Kingdom,Lapsed repeat,9.0,2011-09-08
 13368,United Kingdom,Lapsed repeat,2.0,2011-03-28
 13379,United Kingdom,Active repeat,3.0,2011-11-13
 17616,United Kingdom,Lapsed repeat,3.0,2011-06-19
@@ -2371,6 +2369,7 @@ customer_id,country,segment,orders,last_order
 16667,United Kingdom,Active repeat,2.0,2011-10-02
 18150,United Kingdom,Active repeat,3.0,2011-11-07
 16345,United Kingdom,Recent one-time,1.0,2011-10-26
+12577,France,Active repeat,3.0,2011-11-04
 14753,United Kingdom,Recent one-time,1.0,2011-09-13
 17970,United Kingdom,Lapsed one-time,1.0,2011-05-12
 17014,United Kingdom,Active repeat,3.0,2011-12-01
@@ -2378,7 +2377,6 @@ customer_id,country,segment,orders,last_order
 16916,United Kingdom,Active repeat,2.0,2011-11-16
 13946,United Kingdom,Active repeat,3.0,2011-09-21
 13044,United Kingdom,Lapsed one-time,1.0,2011-02-21
-12577,France,Active repeat,3.0,2011-11-04
 14273,United Kingdom,Active repeat,4.0,2011-10-19
 16275,United Kingdom,Lapsed one-time,1.0,2011-05-27
 14400,United Kingdom,Lapsed one-time,1.0,2011-07-13
@@ -2456,6 +2454,7 @@ customer_id,country,segment,orders,last_order
 12654,Germany,Active repeat,5.0,2011-11-29
 14002,United Kingdom,Lapsed repeat,2.0,2011-07-28
 14463,United Kingdom,Lapsed repeat,3.0,2011-09-02
+17062,United Kingdom,Lapsed repeat,4.0,2011-01-30
 16185,United Kingdom,Active repeat,2.0,2011-11-23
 18043,United Kingdom,Active repeat,3.0,2011-11-15
 15452,United Kingdom,Active repeat,3.0,2011-11-10
@@ -2463,7 +2462,6 @@ customer_id,country,segment,orders,last_order
 15756,United Kingdom,Active repeat,4.0,2011-10-09
 17623,United Kingdom,Recent one-time,1.0,2011-11-07
 15919,United Kingdom,Active repeat,2.0,2011-11-20
-17062,United Kingdom,Lapsed repeat,4.0,2011-01-30
 13721,United Kingdom,Recent one-time,1.0,2011-11-03
 17329,United Kingdom,Active repeat,2.0,2011-11-25
 18017,United Kingdom,Active repeat,3.0,2011-09-19
@@ -2490,26 +2488,26 @@ customer_id,country,segment,orders,last_order
 17429,United Kingdom,Lapsed repeat,3.0,2011-08-03
 15467,United Kingdom,Active repeat,3.0,2011-11-30
 12638,Sweden,Recent one-time,1.0,2011-11-06
+15891,United Kingdom,Lapsed one-time,1.0,2011-04-27
 14851,United Kingdom,Active repeat,2.0,2011-11-16
 15655,United Kingdom,Lapsed one-time,1.0,2011-04-10
 16561,United Kingdom,Active repeat,2.0,2011-12-04
 12426,Germany,Lapsed one-time,1.0,2011-05-29
 16325,United Kingdom,Active repeat,3.0,2011-10-24
-15891,United Kingdom,Lapsed one-time,1.0,2011-04-27
 14034,United Kingdom,Active repeat,3.0,2011-11-17
-15417,United Kingdom,Recent one-time,1.0,2011-09-15
 17391,United Kingdom,Lapsed repeat,2.0,2011-06-29
+15417,United Kingdom,Recent one-time,1.0,2011-09-15
 14317,United Kingdom,Recent one-time,1.0,2011-10-06
 17958,United Kingdom,Lapsed one-time,1.0,2011-08-15
 17415,United Kingdom,Recent one-time,1.0,2011-09-21
 14158,United Kingdom,Recent one-time,1.0,2011-10-30
 14820,United Kingdom,Active repeat,4.0,2011-11-18
+16960,United Kingdom,Active repeat,3.0,2011-11-01
 13885,United Kingdom,Lapsed repeat,2.0,2011-06-03
 17480,United Kingdom,Recent one-time,1.0,2011-09-23
 16614,United Kingdom,Lapsed one-time,1.0,2011-06-10
 12988,United Kingdom,Lapsed one-time,1.0,2011-02-20
 14014,United Kingdom,Recent one-time,1.0,2011-09-23
-16960,United Kingdom,Active repeat,3.0,2011-11-01
 12390,Belgium,Recent one-time,1.0,2011-09-21
 15469,United Kingdom,Active repeat,2.0,2011-10-20
 12863,United Kingdom,Recent one-time,1.0,2011-10-18
@@ -2534,13 +2532,13 @@ customer_id,country,segment,orders,last_order
 17053,United Kingdom,Lapsed one-time,1.0,2011-08-01
 12904,United Kingdom,Active repeat,2.0,2011-11-21
 17374,United Kingdom,Lapsed repeat,2.0,2011-05-05
+15882,United Kingdom,Lapsed repeat,4.0,2011-05-25
 16602,United Kingdom,Recent one-time,1.0,2011-11-03
 15448,United Kingdom,Lapsed one-time,1.0,2011-01-31
 16352,United Kingdom,Active repeat,2.0,2011-11-22
 17333,United Kingdom,Recent one-time,1.0,2011-09-15
 12763,Japan,Lapsed repeat,2.0,2011-07-24
 16955,United Kingdom,Lapsed repeat,4.0,2011-06-08
-15882,United Kingdom,Lapsed repeat,4.0,2011-05-25
 14270,United Kingdom,Lapsed one-time,1.0,2011-01-12
 16488,United Kingdom,Active repeat,3.0,2011-11-06
 13732,United Kingdom,Recent one-time,1.0,2011-11-11
@@ -2574,6 +2572,7 @@ customer_id,country,segment,orders,last_order
 16518,United Kingdom,Active repeat,2.0,2011-10-09
 14130,United Kingdom,Lapsed one-time,1.0,2011-01-24
 12631,Finland,Recent one-time,1.0,2011-10-13
+15006,United Kingdom,Recent one-time,1.0,2011-10-19
 17555,United Kingdom,Active repeat,2.0,2011-11-20
 16368,United Kingdom,Active repeat,2.0,2011-12-07
 12601,Germany,Lapsed repeat,5.0,2011-06-03
@@ -2585,7 +2584,6 @@ customer_id,country,segment,orders,last_order
 12784,Portugal,Recent one-time,1.0,2011-11-24
 15344,United Kingdom,Active repeat,3.0,2011-12-09
 15507,United Kingdom,Lapsed one-time,1.0,2011-06-21
-15006,United Kingdom,Recent one-time,1.0,2011-10-19
 15780,United Kingdom,Lapsed repeat,3.0,2011-06-09
 16859,United Kingdom,Lapsed repeat,2.0,2011-07-18
 14013,United Kingdom,Lapsed repeat,3.0,2011-08-21
@@ -2593,16 +2591,17 @@ customer_id,country,segment,orders,last_order
 13043,United Kingdom,Lapsed one-time,1.0,2011-03-11
 15721,United Kingdom,Recent one-time,1.0,2011-11-28
 15963,United Kingdom,Active repeat,2.0,2011-11-20
+15026,United Kingdom,Active repeat,3.0,2011-09-20
 13005,United Kingdom,Lapsed repeat,2.0,2011-06-19
 15557,United Kingdom,Recent one-time,1.0,2011-11-11
 14896,United Kingdom,Lapsed repeat,2.0,2011-05-19
 14147,United Kingdom,Active repeat,2.0,2011-09-22
 14029,United Kingdom,Active repeat,2.0,2011-10-07
 13579,United Kingdom,Active repeat,2.0,2011-11-25
+16374,United Kingdom,Active repeat,2.0,2011-10-04
 16504,United Kingdom,Recent one-time,1.0,2011-11-14
 13248,United Kingdom,Lapsed repeat,2.0,2011-08-07
 13928,United Kingdom,Active repeat,4.0,2011-11-29
-15026,United Kingdom,Active repeat,3.0,2011-09-20
 16586,United Kingdom,Lapsed one-time,1.0,2011-04-05
 15349,United Kingdom,Lapsed repeat,2.0,2011-07-04
 14967,United Kingdom,Recent one-time,1.0,2011-10-21
@@ -2623,7 +2622,6 @@ customer_id,country,segment,orders,last_order
 16589,United Kingdom,Active repeat,3.0,2011-09-29
 17880,United Kingdom,Lapsed one-time,1.0,2010-12-10
 12811,Portugal,Lapsed repeat,2.0,2011-03-23
-16374,United Kingdom,Active repeat,2.0,2011-10-04
 16768,United Kingdom,Active repeat,3.0,2011-10-23
 15092,United Kingdom,Lapsed repeat,2.0,2011-05-08
 15121,United Kingdom,Active repeat,2.0,2011-10-20
@@ -2671,8 +2669,8 @@ customer_id,country,segment,orders,last_order
 14022,United Kingdom,Lapsed one-time,1.0,2011-04-28
 18233,United Kingdom,Lapsed one-time,1.0,2011-01-18
 15524,United Kingdom,Recent one-time,1.0,2011-11-15
-12391,Cyprus,Recent one-time,1.0,2011-11-18
 16025,United Kingdom,Recent one-time,1.0,2011-11-10
+12391,Cyprus,Recent one-time,1.0,2011-11-18
 16968,United Kingdom,Active repeat,2.0,2011-12-05
 14513,United Kingdom,Lapsed repeat,3.0,2011-08-31
 15468,United Kingdom,Active repeat,2.0,2011-10-19
@@ -2692,14 +2690,14 @@ customer_id,country,segment,orders,last_order
 13066,United Kingdom,Active repeat,2.0,2011-11-15
 13245,United Kingdom,Recent one-time,1.0,2011-10-20
 12827,United Kingdom,Active repeat,3.0,2011-12-04
-15450,United Kingdom,Recent one-time,1.0,2011-11-09
 16884,United Kingdom,Active repeat,2.0,2011-11-02
+15450,United Kingdom,Recent one-time,1.0,2011-11-09
 15230,United Kingdom,Lapsed repeat,2.0,2011-04-14
 15036,United Kingdom,Active repeat,3.0,2011-09-28
 12436,Norway,Lapsed one-time,1.0,2011-09-01
 15553,United Kingdom,Recent one-time,1.0,2011-10-10
-13602,United Kingdom,Recent one-time,1.0,2011-10-06
 15957,United Kingdom,Recent one-time,1.0,2011-11-08
+13602,United Kingdom,Recent one-time,1.0,2011-10-06
 17869,United Kingdom,Lapsed repeat,5.0,2011-08-24
 15360,United Kingdom,Recent one-time,1.0,2011-10-31
 15976,United Kingdom,Lapsed repeat,2.0,2011-06-27
@@ -2722,6 +2720,7 @@ customer_id,country,segment,orders,last_order
 18106,United Kingdom,Lapsed one-time,1.0,2011-01-14
 14757,United Kingdom,Recent one-time,1.0,2011-09-25
 15206,United Kingdom,Active repeat,4.0,2011-11-29
+15889,United Kingdom,Lapsed repeat,2.0,2011-07-06
 14124,United Kingdom,Recent one-time,1.0,2011-09-16
 15361,United Kingdom,Lapsed one-time,1.0,2010-12-13
 18034,United Kingdom,Active repeat,2.0,2011-11-18
@@ -2733,12 +2732,15 @@ customer_id,country,segment,orders,last_order
 16737,United Kingdom,Recent one-time,1.0,2011-10-17
 13473,United Kingdom,Active repeat,2.0,2011-10-10
 12833,United Kingdom,Lapsed one-time,1.0,2011-07-17
+17392,United Kingdom,Lapsed repeat,2.0,2011-02-06
 16816,United Kingdom,Lapsed repeat,4.0,2011-08-28
 12729,France,Lapsed one-time,1.0,2011-08-18
 13889,United Kingdom,Lapsed one-time,1.0,2011-09-08
+17223,United Kingdom,Lapsed repeat,2.0,2011-02-02
+15935,United Kingdom,Lapsed one-time,1.0,2011-04-14
 16957,United Kingdom,Lapsed repeat,2.0,2011-04-14
-15803,United Kingdom,Recent one-time,1.0,2011-10-19
 14139,United Kingdom,Recent one-time,1.0,2011-10-24
+15803,United Kingdom,Recent one-time,1.0,2011-10-19
 15725,United Kingdom,Recent one-time,1.0,2011-11-24
 18001,United Kingdom,Active repeat,2.0,2011-11-27
 16795,United Kingdom,Lapsed one-time,1.0,2010-12-09
@@ -2754,7 +2756,6 @@ customer_id,country,segment,orders,last_order
 15523,United Kingdom,Recent one-time,1.0,2011-09-16
 16272,United Kingdom,Lapsed one-time,1.0,2011-08-15
 15186,United Kingdom,Active repeat,2.0,2011-11-25
-17392,United Kingdom,Lapsed repeat,2.0,2011-02-06
 15099,United Kingdom,Recent one-time,1.0,2011-09-16
 15695,United Kingdom,Lapsed repeat,2.0,2011-03-18
 12930,United Kingdom,Active repeat,2.0,2011-09-22
@@ -2769,9 +2770,9 @@ customer_id,country,segment,orders,last_order
 16629,United Kingdom,Active repeat,2.0,2011-09-27
 16324,United Kingdom,Lapsed repeat,3.0,2011-08-03
 17931,United Kingdom,Lapsed repeat,2.0,2011-07-28
+16399,United Kingdom,Active repeat,2.0,2011-11-20
 15127,United Kingdom,Recent one-time,1.0,2011-10-05
 16947,United Kingdom,Lapsed one-time,1.0,2011-04-18
-16399,United Kingdom,Active repeat,2.0,2011-11-20
 12384,Switzerland,Active repeat,2.0,2011-11-11
 14616,United Kingdom,Lapsed repeat,3.0,2011-04-11
 12970,United Kingdom,Active repeat,4.0,2011-12-02
@@ -2787,7 +2788,6 @@ customer_id,country,segment,orders,last_order
 12592,Germany,Lapsed repeat,2.0,2011-09-08
 15158,United Kingdom,Recent one-time,1.0,2011-10-25
 16500,United Kingdom,Active repeat,6.0,2011-12-05
-15889,United Kingdom,Lapsed repeat,2.0,2011-07-06
 16198,United Kingdom,Recent one-time,1.0,2011-09-25
 12809,Portugal,Lapsed one-time,1.0,2011-06-15
 13615,United Kingdom,Lapsed one-time,1.0,2011-01-25
@@ -2819,7 +2819,6 @@ customer_id,country,segment,orders,last_order
 15342,United Kingdom,Lapsed one-time,1.0,2011-08-02
 12403,Denmark,Recent one-time,1.0,2011-10-21
 16917,United Kingdom,Lapsed one-time,1.0,2011-03-08
-17603,United Kingdom,Recent one-time,1.0,2011-09-22
 13255,United Kingdom,Active repeat,2.0,2011-11-30
 14910,United Kingdom,Active repeat,4.0,2011-12-07
 17379,United Kingdom,Recent one-time,1.0,2011-11-28
@@ -2856,7 +2855,6 @@ customer_id,country,segment,orders,last_order
 13657,United Kingdom,Active repeat,2.0,2011-11-29
 12593,France,Lapsed repeat,3.0,2011-08-23
 17250,United Kingdom,Active repeat,2.0,2011-12-06
-17223,United Kingdom,Lapsed repeat,2.0,2011-02-02
 13338,United Kingdom,Lapsed one-time,1.0,2011-07-05
 13873,United Kingdom,Lapsed repeat,3.0,2011-08-12
 15090,United Kingdom,Lapsed one-time,1.0,2011-02-04
@@ -2871,19 +2869,19 @@ customer_id,country,segment,orders,last_order
 17239,United Kingdom,Lapsed one-time,1.0,2011-01-31
 16552,United Kingdom,Lapsed repeat,2.0,2011-04-11
 12580,Germany,Lapsed one-time,1.0,2011-04-07
-13589,United Kingdom,Active repeat,2.0,2011-11-25
 13656,United Kingdom,Lapsed repeat,2.0,2011-06-28
+13589,United Kingdom,Active repeat,2.0,2011-11-25
 14619,United Kingdom,Lapsed one-time,1.0,2011-04-08
 17878,United Kingdom,Recent one-time,1.0,2011-10-27
 16484,United Kingdom,Lapsed repeat,2.0,2011-06-19
 16930,United Kingdom,Active repeat,3.0,2011-11-13
 13954,United Kingdom,Active repeat,2.0,2011-12-08
 17438,United Kingdom,Lapsed one-time,1.0,2011-03-31
+17078,United Kingdom,Active repeat,2.0,2011-11-03
 15048,United Kingdom,Active repeat,4.0,2011-10-05
 12982,United Kingdom,Lapsed one-time,1.0,2011-04-11
 12890,United Kingdom,Recent one-time,1.0,2011-11-15
 17489,United Kingdom,Active repeat,2.0,2011-10-12
-17078,United Kingdom,Active repeat,2.0,2011-11-03
 12375,Finland,Active repeat,2.0,2011-11-29
 14448,United Kingdom,Active repeat,2.0,2011-11-30
 14048,United Kingdom,Lapsed one-time,1.0,2011-02-07
@@ -2918,6 +2916,7 @@ customer_id,country,segment,orders,last_order
 14886,United Kingdom,Lapsed one-time,1.0,2011-04-01
 15949,United Kingdom,Active repeat,2.0,2011-11-23
 15343,United Kingdom,Recent one-time,1.0,2011-09-13
+15885,United Kingdom,Lapsed one-time,1.0,2011-09-07
 14528,United Kingdom,Recent one-time,1.0,2011-11-02
 16909,United Kingdom,Recent one-time,1.0,2011-09-28
 12538,Spain,Recent one-time,1.0,2011-11-10
@@ -2925,8 +2924,8 @@ customer_id,country,segment,orders,last_order
 14171,United Kingdom,Lapsed one-time,1.0,2011-09-02
 16509,United Kingdom,Lapsed one-time,1.0,2011-02-16
 16485,United Kingdom,Recent one-time,1.0,2011-09-23
-18056,United Kingdom,Lapsed one-time,1.0,2011-02-24
 12915,United Kingdom,Lapsed repeat,2.0,2011-07-14
+18056,United Kingdom,Lapsed one-time,1.0,2011-02-24
 15922,United Kingdom,Lapsed one-time,1.0,2010-12-01
 13856,United Kingdom,Lapsed repeat,3.0,2011-06-24
 14427,United Kingdom,Active repeat,2.0,2011-10-20
@@ -2947,14 +2946,12 @@ customer_id,country,segment,orders,last_order
 16595,United Kingdom,Recent one-time,1.0,2011-10-09
 13780,United Kingdom,Active repeat,2.0,2011-12-02
 13298,United Kingdom,Recent one-time,1.0,2011-12-08
-12908,United Kingdom,Lapsed repeat,2.0,2011-06-16
 15664,United Kingdom,Recent one-time,1.0,2011-10-20
 17948,United Kingdom,Lapsed one-time,1.0,2011-07-15
 16823,United Kingdom,Lapsed one-time,1.0,2011-04-26
 13228,United Kingdom,Recent one-time,1.0,2011-09-19
 13976,United Kingdom,Lapsed one-time,1.0,2011-05-17
 17025,United Kingdom,Active repeat,3.0,2011-10-10
-16971,United Kingdom,Recent one-time,1.0,2011-11-01
 18040,United Kingdom,Active repeat,2.0,2011-11-20
 13453,United Kingdom,Lapsed repeat,2.0,2011-06-27
 14500,United Kingdom,Active repeat,3.0,2011-09-12
@@ -2962,7 +2959,6 @@ customer_id,country,segment,orders,last_order
 16372,United Kingdom,Active repeat,2.0,2011-11-06
 14537,United Kingdom,Recent one-time,1.0,2011-10-13
 17742,United Kingdom,Lapsed repeat,2.0,2011-08-18
-16689,United Kingdom,Active repeat,2.0,2011-09-25
 12845,United Kingdom,Lapsed repeat,4.0,2011-03-17
 13173,United Kingdom,Active repeat,2.0,2011-12-05
 13210,United Kingdom,Lapsed one-time,1.0,2011-09-07
@@ -2970,19 +2966,20 @@ customer_id,country,segment,orders,last_order
 12617,France,Recent one-time,1.0,2011-11-10
 15678,United Kingdom,Recent one-time,1.0,2011-10-18
 18112,United Kingdom,Active repeat,2.0,2011-11-27
+16274,United Kingdom,Lapsed one-time,1.0,2010-12-01
+15901,United Kingdom,Active repeat,3.0,2011-11-23
 14333,United Kingdom,Recent one-time,1.0,2011-10-03
 15870,United Kingdom,Recent one-time,1.0,2011-11-07
 12582,Finland,Lapsed repeat,2.0,2011-04-15
 15789,United Kingdom,Lapsed one-time,1.0,2010-12-16
 13923,United Kingdom,Recent one-time,1.0,2011-10-17
 13332,United Kingdom,Recent one-time,1.0,2011-11-25
+15334,United Kingdom,Lapsed repeat,3.0,2011-07-06
 13740,United Kingdom,Lapsed one-time,1.0,2011-04-13
 13108,United Kingdom,Lapsed one-time,1.0,2010-12-02
-15901,United Kingdom,Active repeat,3.0,2011-11-23
 12498,Germany,Active repeat,3.0,2011-11-18
 13670,United Kingdom,Recent one-time,1.0,2011-09-25
 13887,United Kingdom,Lapsed one-time,1.0,2011-05-19
-15885,United Kingdom,Lapsed one-time,1.0,2011-09-07
 15405,United Kingdom,Lapsed one-time,1.0,2011-06-03
 13927,United Kingdom,Recent one-time,1.0,2011-09-26
 17252,United Kingdom,Lapsed repeat,2.0,2011-08-15
@@ -2991,7 +2988,6 @@ customer_id,country,segment,orders,last_order
 16159,United Kingdom,Lapsed one-time,1.0,2011-03-03
 13052,United Kingdom,Lapsed one-time,1.0,2011-05-11
 14379,United Kingdom,Active repeat,2.0,2011-10-26
-15334,United Kingdom,Lapsed repeat,3.0,2011-07-06
 18155,United Kingdom,Active repeat,3.0,2011-09-25
 17668,United Kingdom,Active repeat,2.0,2011-12-08
 12895,United Kingdom,Active repeat,2.0,2011-10-28
@@ -3030,12 +3026,12 @@ customer_id,country,segment,orders,last_order
 13352,United Kingdom,Recent one-time,1.0,2011-10-10
 17697,United Kingdom,Lapsed one-time,1.0,2011-04-17
 16183,United Kingdom,Recent one-time,1.0,2011-10-03
+13569,United Kingdom,Active repeat,2.0,2011-11-22
 15652,United Kingdom,Lapsed one-time,1.0,2011-09-09
 17736,United Kingdom,Active repeat,3.0,2011-11-30
 15942,United Kingdom,Lapsed one-time,1.0,2011-07-29
 13930,United Kingdom,Active repeat,2.0,2011-10-13
 15900,United Kingdom,Recent one-time,1.0,2011-11-16
-13569,United Kingdom,Active repeat,2.0,2011-11-22
 17973,United Kingdom,Recent one-time,1.0,2011-10-19
 16105,United Kingdom,Lapsed one-time,1.0,2011-04-05
 17384,United Kingdom,Active repeat,2.0,2011-11-20
@@ -3057,18 +3053,17 @@ customer_id,country,segment,orders,last_order
 16850,United Kingdom,Lapsed one-time,1.0,2011-01-10
 16803,United Kingdom,Recent one-time,1.0,2011-10-05
 16177,United Kingdom,Recent one-time,1.0,2011-10-20
-16274,United Kingdom,Lapsed one-time,1.0,2010-12-01
 16030,United Kingdom,Lapsed one-time,1.0,2011-02-03
 15210,United Kingdom,Lapsed one-time,1.0,2011-04-28
-12891,United Kingdom,Lapsed repeat,3.0,2011-06-07
 16478,United Kingdom,Active repeat,3.0,2011-11-14
+12891,United Kingdom,Lapsed repeat,3.0,2011-06-07
 17862,United Kingdom,Lapsed one-time,1.0,2011-01-20
 13706,United Kingdom,Lapsed one-time,1.0,2011-02-10
 12527,Germany,Active repeat,3.0,2011-09-19
 14517,United Kingdom,Active repeat,2.0,2011-11-06
 15130,United Kingdom,Lapsed one-time,1.0,2011-06-23
-16593,United Kingdom,Active repeat,3.0,2011-10-20
 15714,United Kingdom,Active repeat,2.0,2011-11-28
+16593,United Kingdom,Active repeat,3.0,2011-10-20
 12953,United Kingdom,Recent one-time,1.0,2011-11-30
 17615,United Kingdom,Lapsed repeat,3.0,2011-08-01
 13239,United Kingdom,Lapsed one-time,1.0,2011-03-23
@@ -3099,8 +3094,8 @@ customer_id,country,segment,orders,last_order
 15213,United Kingdom,Lapsed repeat,2.0,2011-01-25
 13801,United Kingdom,Recent one-time,1.0,2011-10-04
 12373,Austria,Lapsed one-time,1.0,2011-02-01
-18261,United Kingdom,Active repeat,2.0,2011-10-27
 16685,United Kingdom,Active repeat,2.0,2011-10-09
+18261,United Kingdom,Active repeat,2.0,2011-10-27
 13351,United Kingdom,Recent one-time,1.0,2011-10-04
 15675,United Kingdom,Active repeat,3.0,2011-09-19
 18276,United Kingdom,Recent one-time,1.0,2011-10-27
@@ -3112,8 +3107,8 @@ customer_id,country,segment,orders,last_order
 14484,United Kingdom,Recent one-time,1.0,2011-10-20
 17976,United Kingdom,Lapsed one-time,1.0,2010-12-02
 14823,United Kingdom,Lapsed repeat,3.0,2011-06-12
-13497,United Kingdom,Lapsed repeat,2.0,2011-03-02
 15236,United Kingdom,Lapsed one-time,1.0,2011-02-14
+13497,United Kingdom,Lapsed repeat,2.0,2011-03-02
 12365,Cyprus,Lapsed one-time,1.0,2011-02-21
 16096,United Kingdom,Lapsed one-time,1.0,2011-03-20
 14622,United Kingdom,Lapsed one-time,1.0,2011-06-08
@@ -3139,16 +3134,16 @@ customer_id,country,segment,orders,last_order
 15204,United Kingdom,Lapsed one-time,1.0,2010-12-17
 17458,United Kingdom,Recent one-time,1.0,2011-11-24
 13494,United Kingdom,Lapsed one-time,1.0,2011-02-01
-15872,United Kingdom,Active repeat,2.0,2011-11-25
 14479,United Kingdom,Lapsed repeat,2.0,2011-03-31
+15872,United Kingdom,Active repeat,2.0,2011-11-25
 15597,United Kingdom,Recent one-time,1.0,2011-11-04
+18117,United Kingdom,Recent one-time,1.0,2011-11-14
 12614,Germany,Lapsed one-time,1.0,2011-03-07
-16091,United Kingdom,Lapsed repeat,2.0,2011-07-08
 15766,United Kingdom,Recent one-time,1.0,2011-10-06
+16091,United Kingdom,Lapsed repeat,2.0,2011-07-08
 16473,United Kingdom,Lapsed repeat,3.0,2011-06-28
 17237,United Kingdom,Active repeat,2.0,2011-11-28
 16193,United Kingdom,Lapsed one-time,1.0,2011-04-17
-18117,United Kingdom,Recent one-time,1.0,2011-11-14
 13919,Denmark,Active repeat,2.0,2011-10-11
 14902,United Kingdom,Recent one-time,1.0,2011-11-14
 15970,United Kingdom,Lapsed one-time,1.0,2011-02-09
@@ -3215,6 +3210,7 @@ customer_id,country,segment,orders,last_order
 17732,United Kingdom,Lapsed one-time,1.0,2010-12-02
 16400,United Kingdom,Lapsed one-time,1.0,2011-09-06
 13083,United Kingdom,Active repeat,2.0,2011-12-05
+16689,United Kingdom,Active repeat,2.0,2011-09-25
 17433,United Kingdom,Recent one-time,1.0,2011-09-12
 16425,United Kingdom,Lapsed one-time,1.0,2011-02-10
 14248,United Kingdom,Lapsed one-time,1.0,2011-01-25
@@ -3250,7 +3246,6 @@ customer_id,country,segment,orders,last_order
 18053,United Kingdom,Recent one-time,1.0,2011-09-30
 15857,United Kingdom,Recent one-time,1.0,2011-11-21
 18059,United Kingdom,Active repeat,3.0,2011-11-16
-17531,United Kingdom,Lapsed one-time,1.0,2011-06-02
 13441,United Kingdom,Lapsed one-time,1.0,2011-09-09
 17266,United Kingdom,Active repeat,3.0,2011-12-07
 13751,United Kingdom,Lapsed one-time,1.0,2011-02-24
@@ -3262,12 +3257,13 @@ customer_id,country,segment,orders,last_order
 12350,Norway,Lapsed one-time,1.0,2011-02-02
 14747,United Kingdom,Lapsed one-time,1.0,2011-04-04
 17506,United Kingdom,Recent one-time,1.0,2011-09-25
+15060,United Kingdom,Active repeat,4.0,2011-12-01
 17124,United Kingdom,Lapsed one-time,1.0,2011-06-07
 15732,United Kingdom,Lapsed repeat,2.0,2011-05-11
 14339,United Kingdom,Lapsed one-time,1.0,2011-04-11
+17531,United Kingdom,Lapsed one-time,1.0,2011-06-02
 16402,United Kingdom,Lapsed repeat,2.0,2011-03-20
 17163,United Kingdom,Active repeat,2.0,2011-11-18
-15060,United Kingdom,Active repeat,4.0,2011-12-01
 12566,Germany,Recent one-time,1.0,2011-09-14
 16721,United Kingdom,Lapsed one-time,1.0,2011-03-22
 16956,United Kingdom,Recent one-time,1.0,2011-11-22
@@ -3297,17 +3293,17 @@ customer_id,country,segment,orders,last_order
 15396,United Kingdom,Lapsed one-time,1.0,2011-08-19
 17977,United Kingdom,Recent one-time,1.0,2011-11-10
 17760,United Kingdom,Active repeat,2.0,2011-11-18
-16998,United Kingdom,Lapsed repeat,4.0,2011-07-13
 16432,United Kingdom,Recent one-time,1.0,2011-10-06
+16998,United Kingdom,Lapsed repeat,4.0,2011-07-13
 13760,United Kingdom,Active repeat,2.0,2011-10-16
 16555,United Kingdom,Active repeat,2.0,2011-11-04
 14660,United Kingdom,Active repeat,2.0,2011-09-14
 14953,United Kingdom,Recent one-time,1.0,2011-11-14
 17080,United Kingdom,Active repeat,2.0,2011-11-17
+13708,United Kingdom,Lapsed one-time,1.0,2011-03-13
 16429,United Kingdom,Lapsed one-time,1.0,2011-08-25
 13439,United Kingdom,Lapsed one-time,1.0,2011-03-29
 17783,United Kingdom,Active repeat,2.0,2011-09-28
-13708,United Kingdom,Lapsed one-time,1.0,2011-03-13
 13259,United Kingdom,Recent one-time,1.0,2011-10-09
 17694,United Kingdom,Lapsed one-time,1.0,2011-07-21
 13754,United Kingdom,Lapsed repeat,2.0,2011-07-11
@@ -3381,6 +3377,7 @@ customer_id,country,segment,orders,last_order
 17403,United Kingdom,Recent one-time,1.0,2011-11-03
 12715,Sweden,Lapsed one-time,1.0,2011-08-25
 17708,United Kingdom,Lapsed repeat,2.0,2011-06-05
+17194,United Kingdom,Lapsed one-time,1.0,2010-12-14
 16413,United Kingdom,Recent one-time,1.0,2011-10-14
 16936,United Kingdom,Recent one-time,1.0,2011-11-14
 13189,United Kingdom,Active repeat,2.0,2011-11-21
@@ -3394,18 +3391,18 @@ customer_id,country,segment,orders,last_order
 14915,United Kingdom,Lapsed repeat,2.0,2011-09-09
 14350,United Kingdom,Lapsed one-time,1.0,2011-03-10
 13277,United Kingdom,Active repeat,4.0,2011-11-24
+15894,United Kingdom,Lapsed repeat,2.0,2011-03-31
 13227,United Kingdom,Lapsed one-time,1.0,2011-05-22
 15014,United Kingdom,Active repeat,2.0,2011-10-27
-15894,United Kingdom,Lapsed repeat,2.0,2011-03-31
 13626,United Kingdom,Lapsed one-time,1.0,2011-04-01
 12703,Germany,Recent one-time,1.0,2011-09-29
 13806,United Kingdom,Recent one-time,1.0,2011-10-07
-17896,United Kingdom,Recent one-time,1.0,2011-11-16
 16727,United Kingdom,Lapsed one-time,1.0,2010-12-10
+17896,United Kingdom,Recent one-time,1.0,2011-11-16
 17385,United Kingdom,Recent one-time,1.0,2011-11-25
 16447,United Kingdom,Lapsed one-time,1.0,2011-07-27
-15277,United Kingdom,Recent one-time,1.0,2011-10-24
 14761,United Kingdom,Active repeat,2.0,2011-10-12
+15277,United Kingdom,Recent one-time,1.0,2011-10-24
 14881,United Kingdom,Recent one-time,1.0,2011-11-20
 16226,United Kingdom,Lapsed repeat,3.0,2011-05-20
 15261,United Kingdom,Lapsed one-time,1.0,2011-07-27
@@ -3425,6 +3422,7 @@ customer_id,country,segment,orders,last_order
 17155,United Kingdom,Active repeat,2.0,2011-11-22
 16976,United Kingdom,Lapsed one-time,1.0,2011-03-17
 13512,United Kingdom,Lapsed one-time,1.0,2011-03-24
+16024,United Kingdom,Recent one-time,1.0,2011-11-27
 14764,United Kingdom,Recent one-time,1.0,2011-10-24
 13207,United Kingdom,Active repeat,2.0,2011-11-24
 16596,United Kingdom,Active repeat,2.0,2011-11-24
@@ -3440,8 +3438,8 @@ customer_id,country,segment,orders,last_order
 14658,United Kingdom,Active repeat,2.0,2011-12-04
 15783,United Kingdom,Recent one-time,1.0,2011-11-29
 17278,United Kingdom,Lapsed one-time,1.0,2011-04-12
+12908,United Kingdom,Lapsed repeat,2.0,2011-06-16
 16778,United Kingdom,Active repeat,2.0,2011-09-26
-16024,United Kingdom,Recent one-time,1.0,2011-11-27
 17771,United Kingdom,Active repeat,2.0,2011-10-14
 18270,United Kingdom,Active repeat,2.0,2011-11-01
 15118,United Kingdom,Lapsed one-time,1.0,2011-07-28
@@ -3454,12 +3452,12 @@ customer_id,country,segment,orders,last_order
 13886,United Kingdom,Recent one-time,1.0,2011-09-29
 15634,United Kingdom,Recent one-time,1.0,2011-11-22
 17339,United Kingdom,Lapsed repeat,2.0,2011-09-06
+16601,United Kingdom,Recent one-time,1.0,2011-10-30
 12650,France,Recent one-time,1.0,2011-12-06
 16215,United Kingdom,Recent one-time,1.0,2011-09-20
 18009,United Kingdom,Lapsed one-time,1.0,2011-04-18
 16330,United Kingdom,Active repeat,3.0,2011-11-22
 15776,United Kingdom,Lapsed one-time,1.0,2011-07-29
-16601,United Kingdom,Recent one-time,1.0,2011-10-30
 14523,United Kingdom,Lapsed one-time,1.0,2011-08-23
 16427,United Kingdom,Lapsed repeat,2.0,2011-03-21
 17051,United Kingdom,Lapsed one-time,1.0,2011-05-29
@@ -3491,6 +3489,7 @@ customer_id,country,segment,orders,last_order
 13678,United Kingdom,Lapsed one-time,1.0,2011-07-11
 18213,United Kingdom,Lapsed one-time,1.0,2011-04-17
 16117,United Kingdom,Lapsed one-time,1.0,2011-06-03
+16971,United Kingdom,Recent one-time,1.0,2011-11-01
 15257,United Kingdom,Lapsed one-time,1.0,2011-03-01
 17908,United Kingdom,Lapsed one-time,1.0,2010-12-01
 14995,United Kingdom,Active repeat,2.0,2011-11-01
@@ -3518,7 +3517,6 @@ customer_id,country,segment,orders,last_order
 12660,France,Recent one-time,1.0,2011-11-28
 17212,United Kingdom,Lapsed one-time,1.0,2011-03-31
 13474,United Kingdom,Lapsed one-time,1.0,2011-04-17
-17194,United Kingdom,Lapsed one-time,1.0,2010-12-14
 17572,United Kingdom,Active repeat,4.0,2011-09-29
 18005,United Kingdom,Active repeat,2.0,2011-12-06
 17860,United Kingdom,Lapsed one-time,1.0,2010-12-06
@@ -3554,9 +3552,9 @@ customer_id,country,segment,orders,last_order
 15790,United Kingdom,Recent one-time,1.0,2011-11-29
 13669,United Kingdom,Active repeat,2.0,2011-10-20
 12732,France,Lapsed one-time,1.0,2011-06-13
+14570,United Kingdom,Lapsed repeat,2.0,2011-03-04
 16634,United Kingdom,Lapsed repeat,2.0,2011-05-01
 16392,United Kingdom,Lapsed one-time,1.0,2011-03-15
-14570,United Kingdom,Lapsed repeat,2.0,2011-03-04
 15554,United Kingdom,Lapsed one-time,1.0,2011-03-07
 13739,United Kingdom,Recent one-time,1.0,2011-11-21
 13503,United Kingdom,Recent one-time,1.0,2011-09-29
@@ -3568,8 +3566,10 @@ customer_id,country,segment,orders,last_order
 13858,United Kingdom,Recent one-time,1.0,2011-10-13
 18212,United Kingdom,Lapsed one-time,1.0,2011-01-17
 16179,United Kingdom,Recent one-time,1.0,2011-10-10
+17580,United Kingdom,Lapsed repeat,3.0,2011-04-01
 16189,United Kingdom,Active repeat,2.0,2011-11-24
 16190,United Kingdom,Recent one-time,1.0,2011-10-30
+16519,United Kingdom,Active repeat,2.0,2011-11-14
 12831,United Kingdom,Lapsed one-time,1.0,2011-03-22
 16338,United Kingdom,Lapsed one-time,1.0,2011-07-05
 17619,United Kingdom,Lapsed one-time,1.0,2011-01-31
@@ -3586,10 +3586,9 @@ customer_id,country,segment,orders,last_order
 16591,United Kingdom,Recent one-time,1.0,2011-10-02
 15540,United Kingdom,Recent one-time,1.0,2011-11-28
 16897,United Kingdom,Lapsed repeat,2.0,2011-02-13
-16519,United Kingdom,Active repeat,2.0,2011-11-14
 18193,United Kingdom,Lapsed one-time,1.0,2011-06-27
 16302,United Kingdom,Lapsed one-time,1.0,2011-08-05
-17580,United Kingdom,Lapsed repeat,3.0,2011-04-01
+17928,United Kingdom,Active repeat,2.0,2011-10-25
 15724,United Kingdom,Lapsed repeat,2.0,2011-05-22
 15866,United Kingdom,Lapsed one-time,1.0,2011-08-30
 16017,United Kingdom,Recent one-time,1.0,2011-10-23
@@ -3607,23 +3606,24 @@ customer_id,country,segment,orders,last_order
 18191,United Kingdom,Lapsed one-time,1.0,2011-03-23
 16866,United Kingdom,Lapsed repeat,3.0,2011-07-22
 15052,United Kingdom,Lapsed one-time,1.0,2011-01-24
-16323,United Kingdom,Lapsed one-time,1.0,2011-05-27
-17923,United Kingdom,Lapsed one-time,1.0,2011-03-02
 16752,United Kingdom,Lapsed one-time,1.0,2010-12-02
+17923,United Kingdom,Lapsed one-time,1.0,2011-03-02
+16323,United Kingdom,Lapsed one-time,1.0,2011-05-27
 13099,United Kingdom,Lapsed one-time,1.0,2011-09-01
 15925,United Kingdom,Lapsed one-time,1.0,2011-05-29
 15820,United Kingdom,Lapsed one-time,1.0,2011-01-24
 14964,United Kingdom,Lapsed one-time,1.0,2011-04-06
 13065,United Kingdom,Lapsed one-time,1.0,2010-12-01
 17670,United Kingdom,Lapsed one-time,1.0,2011-04-26
+17843,United Kingdom,Lapsed one-time,1.0,2011-02-09
 15307,United Kingdom,Lapsed one-time,1.0,2011-09-05
 15758,United Kingdom,Recent one-time,1.0,2011-11-15
 13513,United Kingdom,Lapsed one-time,1.0,2011-08-05
 15319,United Kingdom,Lapsed one-time,1.0,2011-03-01
 16619,United Kingdom,Lapsed one-time,1.0,2011-03-21
 17206,United Kingdom,Recent one-time,1.0,2011-10-17
-13017,United Kingdom,Recent one-time,1.0,2011-12-02
 18273,United Kingdom,Active repeat,3.0,2011-12-07
+13017,United Kingdom,Recent one-time,1.0,2011-12-02
 17187,United Kingdom,Lapsed one-time,1.0,2011-04-27
 17394,United Kingdom,Lapsed one-time,1.0,2011-05-04
 17891,United Kingdom,Lapsed one-time,1.0,2011-06-30
@@ -3637,8 +3637,10 @@ customer_id,country,segment,orders,last_order
 13428,United Kingdom,Recent one-time,1.0,2011-11-29
 15347,United Kingdom,Lapsed one-time,1.0,2010-12-08
 17889,United Kingdom,Lapsed repeat,2.0,2011-05-11
+16965,United Kingdom,Lapsed one-time,1.0,2011-04-27
 13859,United Kingdom,Lapsed one-time,1.0,2011-01-17
 12702,Germany,Recent one-time,1.0,2011-11-20
+18126,United Kingdom,Recent one-time,1.0,2011-10-10
 12995,United Kingdom,Recent one-time,1.0,2011-09-15
 13262,United Kingdom,Lapsed one-time,1.0,2011-03-21
 16415,United Kingdom,Recent one-time,1.0,2011-10-26
@@ -3649,12 +3651,10 @@ customer_id,country,segment,orders,last_order
 15593,United Kingdom,Recent one-time,1.0,2011-09-30
 13322,United Kingdom,Recent one-time,1.0,2011-11-22
 16832,United Kingdom,Lapsed repeat,3.0,2011-06-08
-18126,United Kingdom,Recent one-time,1.0,2011-10-10
 17987,United Kingdom,Lapsed one-time,1.0,2011-06-07
 13295,United Kingdom,Lapsed one-time,1.0,2010-12-15
 16178,United Kingdom,Lapsed one-time,1.0,2011-07-24
 12450,Spain,Lapsed repeat,2.0,2011-07-06
-17843,United Kingdom,Lapsed one-time,1.0,2011-02-09
 14185,United Kingdom,Lapsed one-time,1.0,2011-01-12
 14789,United Kingdom,Recent one-time,1.0,2011-11-11
 13349,United Kingdom,Recent one-time,1.0,2011-11-29
@@ -3667,17 +3667,17 @@ customer_id,country,segment,orders,last_order
 16112,United Kingdom,Lapsed repeat,4.0,2011-07-19
 12402,Belgium,Lapsed one-time,1.0,2011-01-20
 13792,United Kingdom,Active repeat,2.0,2011-10-04
+14666,United Kingdom,Recent one-time,1.0,2011-11-15
 15612,United Kingdom,Active repeat,2.0,2011-11-03
 17475,United Kingdom,Recent one-time,1.0,2011-09-21
 15683,United Kingdom,Lapsed one-time,1.0,2011-08-14
-17343,United Kingdom,Lapsed one-time,1.0,2010-12-19
 15198,United Kingdom,Lapsed repeat,2.0,2011-09-08
+17343,United Kingdom,Lapsed one-time,1.0,2010-12-19
 16847,United Kingdom,Recent one-time,1.0,2011-10-27
 14806,United Kingdom,Recent one-time,1.0,2011-09-25
 17383,United Kingdom,Recent one-time,1.0,2011-12-05
 14476,United Kingdom,Lapsed one-time,1.0,2011-03-27
 16887,United Kingdom,Recent one-time,1.0,2011-11-04
-16965,United Kingdom,Lapsed one-time,1.0,2011-04-27
 17608,United Kingdom,Active repeat,2.0,2011-11-06
 14100,United Kingdom,Lapsed one-time,1.0,2011-07-25
 15909,United Kingdom,Lapsed one-time,1.0,2011-06-19
@@ -3692,11 +3692,12 @@ customer_id,country,segment,orders,last_order
 17166,United Kingdom,Active repeat,2.0,2011-11-01
 13663,United Kingdom,Lapsed one-time,1.0,2011-06-13
 14801,United Kingdom,Recent one-time,1.0,2011-10-09
-14697,United Kingdom,Lapsed repeat,2.0,2011-05-05
 14830,United Kingdom,Recent one-time,1.0,2011-10-17
+14697,United Kingdom,Lapsed repeat,2.0,2011-05-05
 17781,United Kingdom,Lapsed repeat,2.0,2011-07-03
 17279,United Kingdom,Recent one-time,1.0,2011-10-13
 18013,United Kingdom,Lapsed repeat,2.0,2011-07-07
+16900,United Kingdom,Active repeat,3.0,2011-11-23
 16124,United Kingdom,Lapsed one-time,1.0,2011-01-26
 13568,United Kingdom,Lapsed one-time,1.0,2011-06-19
 17693,United Kingdom,Lapsed one-time,1.0,2011-07-25
@@ -3707,7 +3708,6 @@ customer_id,country,segment,orders,last_order
 14199,United Kingdom,Lapsed one-time,1.0,2011-05-05
 16097,United Kingdom,Lapsed one-time,1.0,2011-04-13
 13482,United Kingdom,Lapsed one-time,1.0,2011-04-21
-17928,United Kingdom,Active repeat,2.0,2011-10-25
 17680,United Kingdom,Recent one-time,1.0,2011-11-16
 16433,United Kingdom,Recent one-time,1.0,2011-11-11
 15124,United Kingdom,Active repeat,2.0,2011-11-17
@@ -3729,7 +3729,6 @@ customer_id,country,segment,orders,last_order
 18280,United Kingdom,Lapsed one-time,1.0,2011-03-07
 13710,United Kingdom,Recent one-time,1.0,2011-11-08
 14722,United Kingdom,Lapsed one-time,1.0,2011-07-15
-14666,United Kingdom,Recent one-time,1.0,2011-11-15
 12586,Italy,Recent one-time,1.0,2011-11-22
 15041,United Kingdom,Lapsed one-time,1.0,2011-06-22
 12581,Germany,Recent one-time,1.0,2011-10-31
@@ -3739,8 +3738,8 @@ customer_id,country,segment,orders,last_order
 15454,United Kingdom,Lapsed one-time,1.0,2010-12-12
 14705,United Kingdom,Lapsed one-time,1.0,2011-05-25
 16990,United Kingdom,Lapsed one-time,1.0,2011-05-05
-15139,United Kingdom,Lapsed repeat,2.0,2011-04-14
 16620,United Kingdom,Active repeat,2.0,2011-12-06
+15139,United Kingdom,Lapsed repeat,2.0,2011-04-14
 15262,United Kingdom,Lapsed one-time,1.0,2011-01-20
 17660,United Kingdom,Lapsed one-time,1.0,2011-07-21
 14087,United Kingdom,Recent one-time,1.0,2011-12-07
@@ -3762,8 +3761,8 @@ customer_id,country,segment,orders,last_order
 17582,United Kingdom,Lapsed one-time,1.0,2011-04-17
 17331,United Kingdom,Lapsed one-time,1.0,2011-08-08
 16144,United Kingdom,Lapsed one-time,1.0,2011-04-07
-12588,Finland,Recent one-time,1.0,2011-10-31
 12361,Belgium,Lapsed one-time,1.0,2011-02-25
+12588,Finland,Recent one-time,1.0,2011-10-31
 18010,United Kingdom,Lapsed one-time,1.0,2011-03-28
 14355,United Kingdom,Lapsed one-time,1.0,2010-12-09
 14518,United Kingdom,Recent one-time,1.0,2011-10-06
@@ -3774,12 +3773,12 @@ customer_id,country,segment,orders,last_order
 15565,United Kingdom,Active repeat,2.0,2011-10-20
 15670,United Kingdom,Lapsed one-time,1.0,2011-02-16
 14693,United Kingdom,Lapsed one-time,1.0,2011-03-20
+12923,United Kingdom,Recent one-time,1.0,2011-10-06
 13271,United Kingdom,Recent one-time,1.0,2011-11-02
 18048,United Kingdom,Lapsed repeat,2.0,2011-05-20
 13922,United Kingdom,Lapsed one-time,1.0,2010-12-23
 13690,United Kingdom,Recent one-time,1.0,2011-10-11
 16773,United Kingdom,Recent one-time,1.0,2011-10-13
-12923,United Kingdom,Recent one-time,1.0,2011-10-06
 17245,United Kingdom,Lapsed one-time,1.0,2011-05-19
 13560,United Kingdom,Recent one-time,1.0,2011-12-02
 15432,United Kingdom,Recent one-time,1.0,2011-11-16
@@ -3802,6 +3801,7 @@ customer_id,country,segment,orders,last_order
 12551,Spain,Lapsed one-time,1.0,2010-12-17
 16952,United Kingdom,Lapsed repeat,2.0,2011-08-22
 17367,United Kingdom,Lapsed one-time,1.0,2011-04-15
+15920,United Kingdom,Lapsed repeat,3.0,2011-07-08
 16405,United Kingdom,Lapsed repeat,2.0,2011-02-10
 14326,United Kingdom,Lapsed one-time,1.0,2011-04-11
 12797,Portugal,Lapsed one-time,1.0,2010-12-09
@@ -3816,7 +3816,6 @@ customer_id,country,segment,orders,last_order
 13603,United Kingdom,Recent one-time,1.0,2011-11-13
 14552,United Kingdom,Lapsed one-time,1.0,2011-07-11
 14354,United Kingdom,Active repeat,2.0,2011-12-04
-15920,United Kingdom,Lapsed repeat,3.0,2011-07-08
 17110,United Kingdom,Lapsed one-time,1.0,2011-06-27
 17301,United Kingdom,Recent one-time,1.0,2011-11-18
 13223,United Kingdom,Lapsed repeat,2.0,2011-05-23
@@ -3824,6 +3823,7 @@ customer_id,country,segment,orders,last_order
 12920,United Kingdom,Recent one-time,1.0,2011-11-22
 16517,United Kingdom,Lapsed one-time,1.0,2011-03-07
 15733,United Kingdom,Lapsed one-time,1.0,2011-03-02
+18014,United Kingdom,Recent one-time,1.0,2011-11-11
 12622,Germany,Lapsed one-time,1.0,2011-04-21
 15325,United Kingdom,Lapsed one-time,1.0,2011-08-28
 17600,United Kingdom,Recent one-time,1.0,2011-11-22
@@ -3872,13 +3872,13 @@ customer_id,country,segment,orders,last_order
 15447,United Kingdom,Lapsed one-time,1.0,2011-01-13
 13809,Cyprus,Lapsed one-time,1.0,2011-02-07
 14368,United Kingdom,Lapsed one-time,1.0,2011-01-24
+14046,United Kingdom,Lapsed one-time,1.0,2011-02-28
 17698,United Kingdom,Lapsed one-time,1.0,2011-03-24
 15740,United Kingdom,Recent one-time,1.0,2011-10-21
 17026,United Kingdom,Lapsed repeat,2.0,2011-06-07
 17899,United Kingdom,Lapsed one-time,1.0,2011-07-03
 15226,United Kingdom,Lapsed one-time,1.0,2011-02-02
 16406,United Kingdom,Recent one-time,1.0,2011-11-21
-18014,United Kingdom,Recent one-time,1.0,2011-11-11
 16921,United Kingdom,Recent one-time,1.0,2011-10-09
 17517,United Kingdom,Lapsed one-time,1.0,2011-02-04
 16351,United Kingdom,Lapsed one-time,1.0,2011-01-11
@@ -3897,7 +3897,6 @@ customer_id,country,segment,orders,last_order
 16617,United Kingdom,Lapsed one-time,1.0,2011-04-18
 12547,Spain,Lapsed repeat,2.0,2011-05-26
 14208,United Kingdom,Lapsed one-time,1.0,2011-09-06
-14046,United Kingdom,Lapsed one-time,1.0,2011-02-28
 14362,United Kingdom,Recent one-time,1.0,2011-11-17
 17286,United Kingdom,Recent one-time,1.0,2011-11-18
 13697,United Kingdom,Recent one-time,1.0,2011-11-01
@@ -3931,19 +3930,20 @@ customer_id,country,segment,orders,last_order
 12974,United Kingdom,Lapsed one-time,1.0,2011-05-26
 15748,United Kingdom,Recent one-time,1.0,2011-10-30
 12442,Spain,Recent one-time,1.0,2011-12-06
-12736,France,Lapsed one-time,1.0,2011-01-11
 17186,United Kingdom,Active repeat,2.0,2011-10-24
+12736,France,Lapsed one-time,1.0,2011-01-11
 13462,United Kingdom,Lapsed one-time,1.0,2011-04-01
 15705,United Kingdom,Lapsed one-time,1.0,2011-05-22
 16461,United Kingdom,Lapsed one-time,1.0,2011-06-15
 17935,United Kingdom,Lapsed repeat,2.0,2011-07-24
 16287,United Kingdom,Lapsed one-time,1.0,2011-06-23
 13299,United Kingdom,Lapsed one-time,1.0,2011-03-16
-14386,United Kingdom,Lapsed one-time,1.0,2011-02-16
 13584,United Kingdom,Lapsed one-time,1.0,2011-02-06
+14386,United Kingdom,Lapsed one-time,1.0,2011-02-16
 17859,United Kingdom,Lapsed one-time,1.0,2011-02-08
 13561,United Kingdom,Lapsed one-time,1.0,2011-05-08
 14041,United Kingdom,Lapsed one-time,1.0,2011-03-18
+15888,United Kingdom,Recent one-time,1.0,2011-09-20
 15503,United Kingdom,Lapsed one-time,1.0,2010-12-12
 16598,United Kingdom,Lapsed one-time,1.0,2011-02-27
 15388,Canada,Lapsed one-time,1.0,2011-03-14
@@ -3975,9 +3975,8 @@ customer_id,country,segment,orders,last_order
 15042,United Kingdom,Lapsed one-time,1.0,2011-05-24
 14889,United Kingdom,Lapsed one-time,1.0,2011-01-07
 15419,United Kingdom,Recent one-time,1.0,2011-11-15
-15174,United Kingdom,Lapsed one-time,1.0,2011-01-21
 16114,United Kingdom,Lapsed one-time,1.0,2011-06-22
-15888,United Kingdom,Recent one-time,1.0,2011-09-20
+15174,United Kingdom,Lapsed one-time,1.0,2011-01-21
 16665,United Kingdom,Lapsed one-time,1.0,2010-12-12
 17972,United Kingdom,Lapsed one-time,1.0,2011-04-12
 16055,United Kingdom,Lapsed one-time,1.0,2011-05-03
@@ -4005,8 +4004,8 @@ customer_id,country,segment,orders,last_order
 14483,United Kingdom,Lapsed one-time,1.0,2011-03-03
 15276,United Kingdom,Recent one-time,1.0,2011-10-04
 17297,United Kingdom,Recent one-time,1.0,2011-11-22
-15543,United Kingdom,Lapsed one-time,1.0,2011-02-24
 17359,United Kingdom,Recent one-time,1.0,2011-11-28
+15543,United Kingdom,Lapsed one-time,1.0,2011-02-24
 13781,United Kingdom,Lapsed one-time,1.0,2011-04-03
 15135,United Kingdom,Lapsed one-time,1.0,2011-04-14
 15578,United Kingdom,Lapsed one-time,1.0,2011-06-30
@@ -4042,8 +4041,8 @@ customer_id,country,segment,orders,last_order
 17446,United Kingdom,Lapsed repeat,2.0,2011-06-16
 14165,United Kingdom,Lapsed one-time,1.0,2011-03-09
 18015,United Kingdom,Recent one-time,1.0,2011-12-05
-14259,United Kingdom,Lapsed one-time,1.0,2011-07-21
 14314,United Kingdom,Lapsed one-time,1.0,2011-08-25
+14259,United Kingdom,Lapsed one-time,1.0,2011-07-21
 14453,United Kingdom,Lapsed one-time,1.0,2011-06-02
 16542,United Kingdom,Recent one-time,1.0,2011-10-17
 15266,United Kingdom,Lapsed one-time,1.0,2011-01-05
@@ -4065,8 +4064,8 @@ customer_id,country,segment,orders,last_order
 18027,United Kingdom,Lapsed one-time,1.0,2011-09-02
 14972,United Kingdom,Lapsed one-time,1.0,2011-08-03
 13188,United Kingdom,Recent one-time,1.0,2011-11-28
-14632,United Kingdom,Lapsed one-time,1.0,2011-03-22
 16247,United Kingdom,Lapsed one-time,1.0,2011-06-22
+14632,United Kingdom,Lapsed one-time,1.0,2011-03-22
 17852,United Kingdom,Active repeat,2.0,2011-11-28
 17219,United Kingdom,Recent one-time,1.0,2011-11-08
 14652,United Kingdom,Recent one-time,1.0,2011-09-23
@@ -4076,30 +4075,30 @@ customer_id,country,segment,orders,last_order
 12651,France,Lapsed one-time,1.0,2011-01-09
 14457,United Kingdom,Lapsed one-time,1.0,2011-02-02
 15445,United Kingdom,Lapsed one-time,1.0,2011-03-20
-17217,United Kingdom,Lapsed one-time,1.0,2011-04-19
 16828,United Kingdom,Lapsed one-time,1.0,2011-08-19
+17217,United Kingdom,Lapsed one-time,1.0,2011-04-19
 18105,United Kingdom,Recent one-time,1.0,2011-11-02
 16913,United Kingdom,Lapsed one-time,1.0,2011-02-22
 15280,United Kingdom,Lapsed one-time,1.0,2011-06-20
 14689,United Kingdom,Lapsed one-time,1.0,2011-05-15
-16697,United Kingdom,Lapsed one-time,1.0,2011-04-12
 13161,United Kingdom,Lapsed one-time,1.0,2011-01-30
+16697,United Kingdom,Lapsed one-time,1.0,2011-04-12
 13807,United Kingdom,Lapsed one-time,1.0,2010-12-07
 18129,United Kingdom,Lapsed one-time,1.0,2011-04-10
 15610,United Kingdom,Recent one-time,1.0,2011-10-19
 17038,United Kingdom,Recent one-time,1.0,2011-11-09
 14271,United Kingdom,Lapsed one-time,1.0,2011-04-28
 17967,United Kingdom,Lapsed one-time,1.0,2010-12-03
-12756,Japan,Recent one-time,1.0,2011-09-14
 13193,United Kingdom,Recent one-time,1.0,2011-10-09
+12756,Japan,Recent one-time,1.0,2011-09-14
+17957,United Kingdom,Recent one-time,1.0,2011-10-04
 17887,United Kingdom,Lapsed one-time,1.0,2011-08-02
 18120,United Kingdom,Lapsed one-time,1.0,2011-05-09
 13508,United Kingdom,Lapsed one-time,1.0,2011-04-10
 13144,United Kingdom,Lapsed one-time,1.0,2011-01-11
 15537,United Kingdom,Lapsed one-time,1.0,2011-06-29
-15853,United Kingdom,Recent one-time,1.0,2011-10-19
 13519,United Kingdom,Recent one-time,1.0,2011-09-22
-17957,United Kingdom,Recent one-time,1.0,2011-10-04
+15853,United Kingdom,Recent one-time,1.0,2011-10-19
 16963,United Kingdom,Lapsed one-time,1.0,2011-06-05
 14641,United Kingdom,Recent one-time,1.0,2011-11-18
 12734,France,Lapsed one-time,1.0,2010-12-22
@@ -4115,7 +4114,6 @@ customer_id,country,segment,orders,last_order
 16106,United Kingdom,Recent one-time,1.0,2011-10-05
 13226,United Kingdom,Lapsed one-time,1.0,2011-03-11
 12956,United Kingdom,Lapsed one-time,1.0,2011-02-06
-15935,United Kingdom,Lapsed one-time,1.0,2011-04-14
 14661,United Kingdom,Recent one-time,1.0,2011-11-13
 17274,United Kingdom,Recent one-time,1.0,2011-11-04
 16784,United Kingdom,Recent one-time,1.0,2011-11-20
@@ -4138,14 +4136,15 @@ customer_id,country,segment,orders,last_order
 14836,United Kingdom,Active repeat,3.0,2011-11-29
 17962,United Kingdom,Lapsed one-time,1.0,2011-07-20
 14981,United Kingdom,Lapsed one-time,1.0,2011-04-07
-13948,United Kingdom,Lapsed one-time,1.0,2010-12-14
 16462,United Kingdom,Active repeat,3.0,2011-09-27
+13948,United Kingdom,Lapsed one-time,1.0,2010-12-14
 16516,United Kingdom,Recent one-time,1.0,2011-11-09
 18068,United Kingdom,Lapsed one-time,1.0,2011-02-23
 17643,United Kingdom,Lapsed one-time,1.0,2010-12-01
 16006,United Kingdom,Lapsed one-time,1.0,2011-05-12
 18086,United Kingdom,Lapsed one-time,1.0,2011-03-10
 13101,United Kingdom,Lapsed one-time,1.0,2011-04-19
+13235,United Kingdom,Lapsed one-time,1.0,2011-05-11
 16344,United Kingdom,Lapsed one-time,1.0,2011-07-04
 14946,United Kingdom,Recent one-time,1.0,2011-11-25
 17427,United Kingdom,Recent one-time,1.0,2011-09-29
@@ -4177,17 +4176,17 @@ customer_id,country,segment,orders,last_order
 17991,United Kingdom,Lapsed repeat,2.0,2011-04-28
 12821,United Kingdom,Lapsed one-time,1.0,2011-05-09
 14054,United Kingdom,Recent one-time,1.0,2011-10-05
-13551,United Kingdom,Lapsed one-time,1.0,2011-01-24
 13160,United Kingdom,Recent one-time,1.0,2011-11-17
+13551,United Kingdom,Lapsed one-time,1.0,2011-01-24
 15488,United Kingdom,Lapsed one-time,1.0,2011-09-08
-14353,United Kingdom,Lapsed one-time,1.0,2011-05-08
 13947,United Kingdom,Recent one-time,1.0,2011-10-05
+14353,United Kingdom,Lapsed one-time,1.0,2011-05-08
 16506,United Kingdom,Active repeat,2.0,2011-11-20
 15552,United Kingdom,Lapsed one-time,1.0,2011-05-06
 16597,United Kingdom,Recent one-time,1.0,2011-12-05
 14117,United Kingdom,Lapsed one-time,1.0,2011-07-19
-14219,United Kingdom,Recent one-time,1.0,2011-12-05
 14974,United Kingdom,Recent one-time,1.0,2011-11-02
+14219,United Kingdom,Recent one-time,1.0,2011-12-05
 14436,United Kingdom,Lapsed one-time,1.0,2011-09-02
 12353,Bahrain,Lapsed one-time,1.0,2011-05-19
 15212,United Kingdom,Lapsed one-time,1.0,2011-04-12
@@ -4211,20 +4210,20 @@ customer_id,country,segment,orders,last_order
 14109,United Kingdom,Recent one-time,1.0,2011-09-28
 13747,United Kingdom,Lapsed one-time,1.0,2010-12-01
 16078,United Kingdom,Lapsed one-time,1.0,2011-03-01
-13651,United Kingdom,Recent one-time,1.0,2011-10-31
 15753,United Kingdom,Lapsed one-time,1.0,2011-02-08
+13651,United Kingdom,Recent one-time,1.0,2011-10-31
 17942,United Kingdom,Recent one-time,1.0,2011-12-02
-12445,Spain,Recent one-time,1.0,2011-11-17
 14785,United Kingdom,Active repeat,2.0,2011-11-29
+12445,Spain,Recent one-time,1.0,2011-11-17
 13132,United Kingdom,Lapsed one-time,1.0,2011-03-23
 12789,Netherlands,Recent one-time,1.0,2011-10-05
 13992,United Kingdom,Recent one-time,1.0,2011-11-09
 14373,United Kingdom,Lapsed one-time,1.0,2010-12-16
 17536,United Kingdom,Lapsed one-time,1.0,2011-06-15
-16148,United Kingdom,Lapsed one-time,1.0,2011-02-16
 14090,United Kingdom,Lapsed one-time,1.0,2011-01-19
-18113,United Kingdom,Lapsed one-time,1.0,2010-12-06
 15668,United Kingdom,Lapsed one-time,1.0,2011-05-06
+16148,United Kingdom,Lapsed one-time,1.0,2011-02-16
+18113,United Kingdom,Lapsed one-time,1.0,2010-12-06
 17995,United Kingdom,Lapsed one-time,1.0,2011-03-03
 17628,United Kingdom,Recent one-time,1.0,2011-09-19
 16610,United Kingdom,Lapsed one-time,1.0,2011-05-04
@@ -4254,7 +4253,6 @@ customer_id,country,segment,orders,last_order
 13130,United Kingdom,Lapsed one-time,1.0,2011-09-06
 13302,United Kingdom,Lapsed one-time,1.0,2011-07-07
 17263,United Kingdom,Lapsed one-time,1.0,2011-05-15
-14437,United Kingdom,Lapsed one-time,1.0,2010-12-09
 14840,United Kingdom,Lapsed one-time,1.0,2011-03-17
 13218,United Kingdom,Lapsed one-time,1.0,2011-08-04
 15516,United Kingdom,Active repeat,3.0,2011-10-26
@@ -4264,8 +4262,8 @@ customer_id,country,segment,orders,last_order
 12504,Germany,Active repeat,2.0,2011-11-21
 17174,United Kingdom,Lapsed one-time,1.0,2011-05-06
 13391,United Kingdom,Lapsed one-time,1.0,2011-05-20
-13106,United Kingdom,Lapsed one-time,1.0,2011-07-29
 13682,United Kingdom,Lapsed one-time,1.0,2011-06-05
+13106,United Kingdom,Lapsed one-time,1.0,2011-07-29
 14957,United Kingdom,Lapsed one-time,1.0,2011-03-31
 13080,United Kingdom,Lapsed one-time,1.0,2011-06-13
 17775,United Kingdom,Lapsed one-time,1.0,2011-03-30
@@ -4275,8 +4273,8 @@ customer_id,country,segment,orders,last_order
 16349,United Kingdom,Lapsed one-time,1.0,2011-02-22
 15504,United Kingdom,Recent one-time,1.0,2011-09-19
 14865,United Kingdom,Active repeat,2.0,2011-12-02
-15313,United Kingdom,Lapsed one-time,1.0,2011-08-21
 14682,United Kingdom,Lapsed repeat,2.0,2011-06-05
+15313,United Kingdom,Lapsed one-time,1.0,2011-08-21
 17844,Canada,Lapsed one-time,1.0,2011-08-25
 14351,United Kingdom,Lapsed one-time,1.0,2011-06-28
 13011,United Kingdom,Lapsed one-time,1.0,2010-12-02
@@ -4297,47 +4295,52 @@ customer_id,country,segment,orders,last_order
 12855,United Kingdom,Lapsed one-time,1.0,2010-12-02
 16162,United Kingdom,Lapsed one-time,1.0,2011-04-01
 17816,United Kingdom,Active repeat,4.0,2011-11-03
-15940,United Kingdom,Lapsed one-time,1.0,2011-02-01
-14576,United Kingdom,Lapsed one-time,1.0,2010-12-02
-16856,United Kingdom,Recent one-time,1.0,2011-11-25
 17831,United Kingdom,Recent one-time,1.0,2011-11-06
+16856,United Kingdom,Recent one-time,1.0,2011-11-25
+14576,United Kingdom,Lapsed one-time,1.0,2010-12-02
 15744,United Kingdom,Recent one-time,1.0,2011-09-23
 16765,United Kingdom,Lapsed one-time,1.0,2011-02-18
 17408,United Kingdom,Lapsed one-time,1.0,2011-06-29
+15940,United Kingdom,Lapsed one-time,1.0,2011-02-01
 13120,United Kingdom,Lapsed one-time,1.0,2011-04-15
 15657,United Kingdom,Recent one-time,1.0,2011-11-17
 17102,United Kingdom,Lapsed one-time,1.0,2011-03-23
 16257,United Kingdom,Lapsed one-time,1.0,2011-06-16
-16953,United Kingdom,Recent one-time,1.0,2011-11-09
 17986,United Kingdom,Recent one-time,1.0,2011-10-14
+16953,United Kingdom,Recent one-time,1.0,2011-11-09
 16093,United Kingdom,Lapsed one-time,1.0,2011-08-25
+17900,United Kingdom,Lapsed repeat,2.0,2011-06-02
 17763,United Kingdom,Lapsed one-time,1.0,2011-03-21
 13307,United Kingdom,Lapsed one-time,1.0,2011-08-11
-17900,United Kingdom,Lapsed repeat,2.0,2011-06-02
 17956,United Kingdom,Lapsed one-time,1.0,2011-04-04
-18072,United Kingdom,Lapsed one-time,1.0,2011-06-07
-16454,United Kingdom,Recent one-time,1.0,2011-10-06
 16738,United Kingdom,Lapsed one-time,1.0,2011-02-15
 16446,United Kingdom,Active repeat,2.0,2011-12-09
 18274,United Kingdom,Recent one-time,1.0,2011-11-09
-13364,United Kingdom,Recent one-time,1.0,2011-09-29
 12558,USA,Recent one-time,1.0,2011-12-02
-13762,United Kingdom,Lapsed one-time,1.0,2011-05-05
-14792,United Kingdom,Recent one-time,1.0,2011-10-07
-14557,United Kingdom,Recent one-time,1.0,2011-09-15
-13672,United Kingdom,Lapsed repeat,2.0,2011-02-11
+12346,United Kingdom,Lapsed one-time,1.0,2011-01-18
 18268,United Kingdom,Lapsed one-time,1.0,2011-07-28
 16878,United Kingdom,Recent one-time,1.0,2011-09-16
+13364,United Kingdom,Recent one-time,1.0,2011-09-29
 12607,USA,Recent one-time,1.0,2011-10-10
 12454,Spain,Recent one-time,1.0,2011-10-14
-12346,United Kingdom,Lapsed one-time,1.0,2011-01-18
+18072,United Kingdom,Lapsed one-time,1.0,2011-06-07
+14557,United Kingdom,Recent one-time,1.0,2011-09-15
+13762,United Kingdom,Lapsed one-time,1.0,2011-05-05
+14792,United Kingdom,Recent one-time,1.0,2011-10-07
+16454,United Kingdom,Recent one-time,1.0,2011-10-06
+14437,United Kingdom,Lapsed one-time,1.0,2010-12-09
+13672,United Kingdom,Lapsed repeat,2.0,2011-02-11
 16546,United Kingdom,Lapsed repeat,2.0,2011-02-22
 17548,United Kingdom,Lapsed one-time,1.0,2011-04-20
+17603,United Kingdom,Recent one-time,1.0,2011-09-22
 0,,No customer ID,,
+12503,,Returns only,,
+12505,,Returns only,,
 12605,,Returns only,,
 12666,,Returns only,,
 12870,,Returns only,,
 12943,,Returns only,,
+13154,,Returns only,,
 13693,,Returns only,,
 13829,,Returns only,,
 13958,,Returns only,,
@@ -4346,8 +4349,11 @@ customer_id,country,segment,orders,last_order
 14627,,Returns only,,
 14679,,Returns only,,
 14777,,Returns only,,
+15369,,Returns only,,
+15590,,Returns only,,
 15638,,Returns only,,
 15728,,Returns only,,
+15802,,Returns only,,
 15823,,Returns only,,
 16061,,Returns only,,
 16138,,Returns only,,
@@ -4357,8 +4363,11 @@ customer_id,country,segment,orders,last_order
 16579,,Returns only,,
 16742,,Returns only,,
 16995,,Returns only,,
+17065,,Returns only,,
 17307,,Returns only,,
+17448,,Returns only,,
 17547,,Returns only,,
 17820,,Returns only,,
+17846,,Returns only,,
 18141,,Returns only,,
 18256,,Returns only,,
